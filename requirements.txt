@@ -1,0 +1,16 @@
+# FoodEstimation: Python dependencies (ML pipeline + backend + notebooks), Python 3.11.
+# Real dependency lists live in ml/pyproject.toml and backend/pyproject.toml; this file installs both.
+#
+#   py -3.11 -m venv .venv
+#   .venv\Scripts\python -m pip install -r requirements.txt
+#
+# Exact versions of the tested environment: requirements-lock.txt
+# CPU only (no NVIDIA GPU): replace cu128 below with cpu.
+
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch>=2.5
+torchvision>=0.20
+
+-e ./ml[dev]        # package foodest: numpy, scipy, opencv, transformers, ultralytics, ... (+ notebooks tooling)
+-e ./backend[dev]   # FastAPI, SQLAlchemy, Alembic, PyMySQL, JWT, bcrypt, ... (+ pytest, httpx)
+scikit-learn>=1.5   # notebook 14 (mass correction E training)

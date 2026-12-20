@@ -1,0 +1,429 @@
+file,label,fpb_class,detected,model,top1,top3,pred,has_train_data
+achichuk_small_0.jpg,salad_fresh,achichuk,True,B zero-shot,False,False,tomato,False
+achichuk_small_0.jpg,salad_fresh,achichuk,True,C1 linear probe,False,False,tomato,False
+achichuk_small_0.jpg,salad_fresh,achichuk,True,C2 ConvNeXt-T,False,False,tomato,False
+achichuk_small_0.jpg,salad_fresh,achichuk,True,H гібрид,False,False,tomato,False
+achichuk_average_0.jpg,salad_fresh,achichuk,True,B zero-shot,False,False,tomato,False
+achichuk_average_0.jpg,salad_fresh,achichuk,True,C1 linear probe,False,False,bell_pepper,False
+achichuk_average_0.jpg,salad_fresh,achichuk,True,C2 ConvNeXt-T,False,False,tomato,False
+achichuk_average_0.jpg,salad_fresh,achichuk,True,H гібрид,False,False,tomato,False
+achichuk_big_0.jpg,salad_fresh,achichuk,True,B zero-shot,False,False,bacon,False
+achichuk_big_0.jpg,salad_fresh,achichuk,True,C1 linear probe,False,False,bell_pepper,False
+achichuk_big_0.jpg,salad_fresh,achichuk,True,C2 ConvNeXt-T,False,False,tomato,False
+achichuk_big_0.jpg,salad_fresh,achichuk,True,H гібрид,False,False,bacon,False
+beef_average_0.jpg,beef,beef,True,B zero-shot,True,True,beef,False
+beef_average_0.jpg,beef,beef,True,C1 linear probe,False,False,steak,False
+beef_average_0.jpg,beef,beef,True,C2 ConvNeXt-T,False,False,steak,False
+beef_average_0.jpg,beef,beef,True,H гібрид,False,False,steak,False
+beef_small_0.jpg,beef,beef,True,B zero-shot,False,True,prime_rib,False
+beef_small_0.jpg,beef,beef,True,C1 linear probe,False,False,steak,False
+beef_small_0.jpg,beef,beef,True,C2 ConvNeXt-T,False,False,steak,False
+beef_small_0.jpg,beef,beef,True,H гібрид,False,False,steak,False
+beet_salad_big_0.jpg,beet_salad,beet_salad,True,B zero-shot,False,True,vinegret,True
+beet_salad_big_0.jpg,beet_salad,beet_salad,True,C1 linear probe,True,True,beet_salad,True
+beet_salad_big_0.jpg,beet_salad,beet_salad,True,C2 ConvNeXt-T,False,False,beef_tartare,True
+beet_salad_big_0.jpg,beet_salad,beet_salad,True,H гібрид,True,True,beet_salad,True
+beet_salad_average_0.jpg,beet_salad,beet_salad,True,B zero-shot,False,True,vinegret,True
+beet_salad_average_0.jpg,beet_salad,beet_salad,True,C1 linear probe,True,True,beet_salad,True
+beet_salad_average_0.jpg,beet_salad,beet_salad,True,C2 ConvNeXt-T,False,True,cabbage,True
+beet_salad_average_0.jpg,beet_salad,beet_salad,True,H гібрид,True,True,beet_salad,True
+beet_salad_small_0.jpg,beet_salad,beet_salad,True,B zero-shot,False,True,vinegret,True
+beet_salad_small_0.jpg,beet_salad,beet_salad,True,C1 linear probe,True,True,beet_salad,True
+beet_salad_small_0.jpg,beet_salad,beet_salad,True,C2 ConvNeXt-T,False,True,cabbage,True
+beet_salad_small_0.jpg,beet_salad,beet_salad,True,H гібрид,False,True,vinegret,True
+bliny_big_0.jpg,blini,bliny,True,B zero-shot,True,True,blini,False
+bliny_big_0.jpg,blini,bliny,True,C1 linear probe,False,False,pancakes,False
+bliny_big_0.jpg,blini,bliny,True,C2 ConvNeXt-T,False,False,chicken_quesadilla,False
+bliny_big_0.jpg,blini,bliny,True,H гібрид,False,False,pancakes,False
+bliny_small_0.jpg,blini,bliny,True,B zero-shot,True,True,blini,False
+bliny_small_0.jpg,blini,bliny,True,C1 linear probe,False,False,bread,False
+bliny_small_0.jpg,blini,bliny,True,C2 ConvNeXt-T,False,False,bread,False
+bliny_small_0.jpg,blini,bliny,True,H гібрид,False,False,bread,False
+bliny_average_0.jpg,blini,bliny,True,B zero-shot,False,True,spring_rolls,False
+bliny_average_0.jpg,blini,bliny,True,C1 linear probe,False,False,bread,False
+bliny_average_0.jpg,blini,bliny,True,C2 ConvNeXt-T,False,False,bread,False
+bliny_average_0.jpg,blini,bliny,True,H гібрид,False,False,bread,False
+borsh_average_0.jpg,borscht,borsh,True,B zero-shot,False,False,hot_and_sour_soup,False
+borsh_average_0.jpg,borscht,borsh,True,C1 linear probe,False,False,lobster_bisque,False
+borsh_average_0.jpg,borscht,borsh,True,C2 ConvNeXt-T,False,False,lobster_bisque,False
+borsh_average_0.jpg,borscht,borsh,True,H гібрид,False,False,hot_and_sour_soup,False
+borsh_big_0.jpg,borscht,borsh,True,B zero-shot,False,True,hot_and_sour_soup,False
+borsh_big_0.jpg,borscht,borsh,True,C1 linear probe,False,False,hot_and_sour_soup,False
+borsh_big_0.jpg,borscht,borsh,True,C2 ConvNeXt-T,False,False,hot_and_sour_soup,False
+borsh_big_0.jpg,borscht,borsh,True,H гібрид,False,True,hot_and_sour_soup,False
+borsh_small_0.jpg,borscht,borsh,True,B zero-shot,True,True,borscht,False
+borsh_small_0.jpg,borscht,borsh,True,C1 linear probe,False,False,berries,False
+borsh_small_0.jpg,borscht,borsh,True,C2 ConvNeXt-T,False,False,tomato,False
+borsh_small_0.jpg,borscht,borsh,True,H гібрид,True,True,borscht,False
+bread_average_0.jpg,bread,bread,True,B zero-shot,True,True,bread,True
+bread_average_0.jpg,bread,bread,True,C1 linear probe,True,True,bread,True
+bread_average_0.jpg,bread,bread,True,C2 ConvNeXt-T,True,True,bread,True
+bread_average_0.jpg,bread,bread,True,H гібрид,True,True,bread,True
+bread_big_0.jpg,bread,bread,True,B zero-shot,True,True,bread,True
+bread_big_0.jpg,bread,bread,True,C1 linear probe,True,True,bread,True
+bread_big_0.jpg,bread,bread,True,C2 ConvNeXt-T,True,True,bread,True
+bread_big_0.jpg,bread,bread,True,H гібрид,True,True,bread,True
+bread_small_0.jpg,bread,bread,True,B zero-shot,True,True,bread,True
+bread_small_0.jpg,bread,bread,True,C1 linear probe,True,True,bread,True
+bread_small_0.jpg,bread,bread,True,C2 ConvNeXt-T,True,True,bread,True
+bread_small_0.jpg,bread,bread,True,H гібрид,True,True,bread,True
+broccoli_big_0.jpg,broccoli,broccoli,True,B zero-shot,False,False,pasta,True
+broccoli_big_0.jpg,broccoli,broccoli,True,C1 linear probe,False,False,lettuce,True
+broccoli_big_0.jpg,broccoli,broccoli,True,C2 ConvNeXt-T,False,False,beignets,True
+broccoli_big_0.jpg,broccoli,broccoli,True,H гібрид,False,False,pasta,True
+broccoli_small_0.jpg,broccoli,broccoli,True,B zero-shot,True,True,broccoli,True
+broccoli_small_0.jpg,broccoli,broccoli,True,C1 linear probe,False,True,cauliflower,True
+broccoli_small_0.jpg,broccoli,broccoli,True,C2 ConvNeXt-T,False,False,cauliflower,True
+broccoli_small_0.jpg,broccoli,broccoli,True,H гібрид,False,True,cauliflower,True
+broccoli_average_0.jpg,broccoli,broccoli,True,B zero-shot,True,True,broccoli,True
+broccoli_average_0.jpg,broccoli,broccoli,True,C1 linear probe,True,True,broccoli,True
+broccoli_average_0.jpg,broccoli,broccoli,True,C2 ConvNeXt-T,True,True,broccoli,True
+broccoli_average_0.jpg,broccoli,broccoli,True,H гібрид,True,True,broccoli,True
+buckwheat_big_0.jpg,buckwheat,buckwheat,True,B zero-shot,True,True,buckwheat,False
+buckwheat_big_0.jpg,buckwheat,buckwheat,True,C1 linear probe,False,False,white_rice,False
+buckwheat_big_0.jpg,buckwheat,buckwheat,True,C2 ConvNeXt-T,False,False,chocolate_cake,False
+buckwheat_big_0.jpg,buckwheat,buckwheat,True,H гібрид,True,True,buckwheat,False
+buckwheat_small_0.jpg,buckwheat,buckwheat,True,B zero-shot,True,True,buckwheat,False
+buckwheat_small_0.jpg,buckwheat,buckwheat,True,C1 linear probe,False,False,green_beans,False
+buckwheat_small_0.jpg,buckwheat,buckwheat,True,C2 ConvNeXt-T,False,False,white_rice,False
+buckwheat_small_0.jpg,buckwheat,buckwheat,True,H гібрид,True,True,buckwheat,False
+buckwheat_average_0.jpg,buckwheat,buckwheat,True,B zero-shot,True,True,buckwheat,False
+buckwheat_average_0.jpg,buckwheat,buckwheat,True,C1 linear probe,False,False,almonds,False
+buckwheat_average_0.jpg,buckwheat,buckwheat,True,C2 ConvNeXt-T,False,False,fried_rice,False
+buckwheat_average_0.jpg,buckwheat,buckwheat,True,H гібрид,True,True,buckwheat,False
+burger_average_0.jpg,hamburger,burger,True,B zero-shot,True,True,hamburger,True
+burger_average_0.jpg,hamburger,burger,True,C1 linear probe,False,True,bread,True
+burger_average_0.jpg,hamburger,burger,True,C2 ConvNeXt-T,False,True,bread,True
+burger_average_0.jpg,hamburger,burger,True,H гібрид,False,True,bread,True
+burger_small_0.jpg,hamburger,burger,True,B zero-shot,True,True,hamburger,True
+burger_small_0.jpg,hamburger,burger,True,C1 linear probe,False,False,bread,True
+burger_small_0.jpg,hamburger,burger,True,C2 ConvNeXt-T,False,False,bread,True
+burger_small_0.jpg,hamburger,burger,True,H гібрид,False,False,bread,True
+burger_big_0.jpg,hamburger,burger,True,B zero-shot,True,True,hamburger,True
+burger_big_0.jpg,hamburger,burger,True,C1 linear probe,False,True,bread,True
+burger_big_0.jpg,hamburger,burger,True,C2 ConvNeXt-T,False,True,bread,True
+burger_big_0.jpg,hamburger,burger,True,H гібрид,False,True,bread,True
+caesar_salad_small_0.jpg,caesar_salad,caesar_salad,True,B zero-shot,True,True,caesar_salad,True
+caesar_salad_small_0.jpg,caesar_salad,caesar_salad,True,C1 linear probe,False,True,lettuce,True
+caesar_salad_small_0.jpg,caesar_salad,caesar_salad,True,C2 ConvNeXt-T,False,True,lettuce,True
+caesar_salad_small_0.jpg,caesar_salad,caesar_salad,True,H гібрид,False,True,lettuce,True
+caesar_salad_average_0.jpg,caesar_salad,caesar_salad,True,B zero-shot,True,True,caesar_salad,True
+caesar_salad_average_0.jpg,caesar_salad,caesar_salad,True,C1 linear probe,False,True,lettuce,True
+caesar_salad_average_0.jpg,caesar_salad,caesar_salad,True,C2 ConvNeXt-T,False,False,bread,True
+caesar_salad_average_0.jpg,caesar_salad,caesar_salad,True,H гібрид,False,True,lettuce,True
+caesar_salad_big_0.jpg,caesar_salad,caesar_salad,True,B zero-shot,True,True,caesar_salad,True
+caesar_salad_big_0.jpg,caesar_salad,caesar_salad,True,C1 linear probe,True,True,caesar_salad,True
+caesar_salad_big_0.jpg,caesar_salad,caesar_salad,True,C2 ConvNeXt-T,True,True,caesar_salad,True
+caesar_salad_big_0.jpg,caesar_salad,caesar_salad,True,H гібрид,True,True,caesar_salad,True
+cheesecake_small_0.jpg,cheesecake,cheesecake,True,B zero-shot,True,True,cheesecake,True
+cheesecake_small_0.jpg,cheesecake,cheesecake,True,C1 linear probe,True,True,cheesecake,True
+cheesecake_small_0.jpg,cheesecake,cheesecake,True,C2 ConvNeXt-T,True,True,cheesecake,True
+cheesecake_small_0.jpg,cheesecake,cheesecake,True,H гібрид,True,True,cheesecake,True
+cheesecake_average_0.jpg,cheesecake,cheesecake,True,B zero-shot,True,True,cheesecake,True
+cheesecake_average_0.jpg,cheesecake,cheesecake,True,C1 linear probe,True,True,cheesecake,True
+cheesecake_average_0.jpg,cheesecake,cheesecake,True,C2 ConvNeXt-T,False,True,chocolate_mousse,True
+cheesecake_average_0.jpg,cheesecake,cheesecake,True,H гібрид,True,True,cheesecake,True
+cheesecake_average_1.jpg,cheesecake,cheesecake,True,B zero-shot,True,True,cheesecake,True
+cheesecake_average_1.jpg,cheesecake,cheesecake,True,C1 linear probe,True,True,cheesecake,True
+cheesecake_average_1.jpg,cheesecake,cheesecake,True,C2 ConvNeXt-T,False,False,chocolate_cake,True
+cheesecake_average_1.jpg,cheesecake,cheesecake,True,H гібрид,True,True,cheesecake,True
+chicken_small_0.jpg,chicken_breast,chicken,True,B zero-shot,False,False,pork,True
+chicken_small_0.jpg,chicken_breast,chicken,True,C1 linear probe,False,True,pork,True
+chicken_small_0.jpg,chicken_breast,chicken,True,C2 ConvNeXt-T,False,False,bread,True
+chicken_small_0.jpg,chicken_breast,chicken,True,H гібрид,False,False,pork,True
+chicken_average_0.jpg,chicken_breast,chicken,True,B zero-shot,False,True,pork,True
+chicken_average_0.jpg,chicken_breast,chicken,True,C1 linear probe,True,True,chicken_breast,True
+chicken_average_0.jpg,chicken_breast,chicken,True,C2 ConvNeXt-T,False,True,pork,True
+chicken_average_0.jpg,chicken_breast,chicken,True,H гібрид,True,True,chicken_breast,True
+chicken_average_1.jpg,chicken_breast,chicken,True,B zero-shot,False,True,pork,True
+chicken_average_1.jpg,chicken_breast,chicken,True,C1 linear probe,True,True,chicken_breast,True
+chicken_average_1.jpg,chicken_breast,chicken,True,C2 ConvNeXt-T,False,True,pork,True
+chicken_average_1.jpg,chicken_breast,chicken,True,H гібрид,True,True,chicken_breast,True
+cottage_cheese_average_0.jpg,cottage_cheese,cottage_cheese,True,B zero-shot,True,True,cottage_cheese,False
+cottage_cheese_average_0.jpg,cottage_cheese,cottage_cheese,True,C1 linear probe,False,False,white_rice,False
+cottage_cheese_average_0.jpg,cottage_cheese,cottage_cheese,True,C2 ConvNeXt-T,False,False,white_rice,False
+cottage_cheese_average_0.jpg,cottage_cheese,cottage_cheese,True,H гібрид,True,True,cottage_cheese,False
+cottage_cheese_big_0.jpg,cottage_cheese,cottage_cheese,True,B zero-shot,True,True,cottage_cheese,False
+cottage_cheese_big_0.jpg,cottage_cheese,cottage_cheese,True,C1 linear probe,False,False,white_rice,False
+cottage_cheese_big_0.jpg,cottage_cheese,cottage_cheese,True,C2 ConvNeXt-T,False,False,white_rice,False
+cottage_cheese_big_0.jpg,cottage_cheese,cottage_cheese,True,H гібрид,True,True,cottage_cheese,False
+cottage_cheese_small_0.jpg,cottage_cheese,cottage_cheese,True,B zero-shot,True,True,cottage_cheese,False
+cottage_cheese_small_0.jpg,cottage_cheese,cottage_cheese,True,C1 linear probe,False,False,cauliflower,False
+cottage_cheese_small_0.jpg,cottage_cheese,cottage_cheese,True,C2 ConvNeXt-T,False,False,white_rice,False
+cottage_cheese_small_0.jpg,cottage_cheese,cottage_cheese,True,H гібрид,True,True,cottage_cheese,False
+cupcake_big_0.jpg,cup_cakes,cupcake,True,B zero-shot,True,True,cup_cakes,True
+cupcake_big_0.jpg,cup_cakes,cupcake,True,C1 linear probe,True,True,cup_cakes,True
+cupcake_big_0.jpg,cup_cakes,cupcake,True,C2 ConvNeXt-T,True,True,cup_cakes,True
+cupcake_big_0.jpg,cup_cakes,cupcake,True,H гібрид,True,True,cup_cakes,True
+cupcake_average_0.jpg,cup_cakes,cupcake,True,B zero-shot,True,True,cup_cakes,True
+cupcake_average_0.jpg,cup_cakes,cupcake,True,C1 linear probe,False,True,ice_cream,True
+cupcake_average_0.jpg,cup_cakes,cupcake,True,C2 ConvNeXt-T,False,False,chocolate_mousse,True
+cupcake_average_0.jpg,cup_cakes,cupcake,True,H гібрид,True,True,cup_cakes,True
+cupcake_small_0.jpg,cup_cakes,cupcake,True,B zero-shot,True,True,cup_cakes,True
+cupcake_small_0.jpg,cup_cakes,cupcake,True,C1 linear probe,False,True,bread,True
+cupcake_small_0.jpg,cup_cakes,cupcake,True,C2 ConvNeXt-T,False,True,ice_cream,True
+cupcake_small_0.jpg,cup_cakes,cupcake,True,H гібрид,False,True,bread,True
+egg_na_0.jpg,boiled_egg,egg,True,B zero-shot,False,False,fried_egg,True
+egg_na_0.jpg,boiled_egg,egg,True,C1 linear probe,True,True,boiled_egg,True
+egg_na_0.jpg,boiled_egg,egg,True,C2 ConvNeXt-T,True,True,boiled_egg,True
+egg_na_0.jpg,boiled_egg,egg,True,H гібрид,True,True,boiled_egg,True
+fettucini_big_0.jpg,pasta,fettucini,True,B zero-shot,False,True,chicken_soup,True
+fettucini_big_0.jpg,pasta,fettucini,True,C1 linear probe,False,True,ice_cream,True
+fettucini_big_0.jpg,pasta,fettucini,True,C2 ConvNeXt-T,False,False,spaghetti_carbonara,True
+fettucini_big_0.jpg,pasta,fettucini,True,H гібрид,False,True,chicken_soup,True
+fettucini_small_0.jpg,pasta,fettucini,True,B zero-shot,False,False,caesar_salad,True
+fettucini_small_0.jpg,pasta,fettucini,True,C1 linear probe,False,False,caprese_salad,True
+fettucini_small_0.jpg,pasta,fettucini,True,C2 ConvNeXt-T,False,False,greek_salad,True
+fettucini_small_0.jpg,pasta,fettucini,True,H гібрид,False,False,caesar_salad,True
+fettucini_average_0.jpg,pasta,fettucini,True,B zero-shot,True,True,pasta,True
+fettucini_average_0.jpg,pasta,fettucini,True,C1 linear probe,False,False,boiled_egg,True
+fettucini_average_0.jpg,pasta,fettucini,True,C2 ConvNeXt-T,False,False,spaghetti_carbonara,True
+fettucini_average_0.jpg,pasta,fettucini,True,H гібрид,True,True,pasta,True
+french_fries_average_0.jpg,french_fries,french_fries,True,B zero-shot,True,True,french_fries,True
+french_fries_average_0.jpg,french_fries,french_fries,True,C1 linear probe,True,True,french_fries,True
+french_fries_average_0.jpg,french_fries,french_fries,True,C2 ConvNeXt-T,True,True,french_fries,True
+french_fries_average_0.jpg,french_fries,french_fries,True,H гібрид,True,True,french_fries,True
+french_fries_average_1.jpg,french_fries,french_fries,True,B zero-shot,True,True,french_fries,True
+french_fries_average_1.jpg,french_fries,french_fries,True,C1 linear probe,True,True,french_fries,True
+french_fries_average_1.jpg,french_fries,french_fries,True,C2 ConvNeXt-T,True,True,french_fries,True
+french_fries_average_1.jpg,french_fries,french_fries,True,H гібрид,True,True,french_fries,True
+french_fries_big_0.jpg,french_fries,french_fries,True,B zero-shot,True,True,french_fries,True
+french_fries_big_0.jpg,french_fries,french_fries,True,C1 linear probe,True,True,french_fries,True
+french_fries_big_0.jpg,french_fries,french_fries,True,C2 ConvNeXt-T,True,True,french_fries,True
+french_fries_big_0.jpg,french_fries,french_fries,True,H гібрид,True,True,french_fries,True
+fresh_salad_small_0.jpg,salad_fresh,fresh_salad,True,B zero-shot,True,True,salad_fresh,False
+fresh_salad_small_0.jpg,salad_fresh,fresh_salad,True,C1 linear probe,False,False,tomato,False
+fresh_salad_small_0.jpg,salad_fresh,fresh_salad,True,C2 ConvNeXt-T,False,False,greek_salad,False
+fresh_salad_small_0.jpg,salad_fresh,fresh_salad,True,H гібрид,False,False,tomato,False
+fresh_salad_big_0.jpg,salad_fresh,fresh_salad,True,B zero-shot,True,True,salad_fresh,False
+fresh_salad_big_0.jpg,salad_fresh,fresh_salad,True,C1 linear probe,False,False,greek_salad,False
+fresh_salad_big_0.jpg,salad_fresh,fresh_salad,True,C2 ConvNeXt-T,False,False,greek_salad,False
+fresh_salad_big_0.jpg,salad_fresh,fresh_salad,True,H гібрид,True,True,salad_fresh,False
+fresh_salad_average_0.jpg,salad_fresh,fresh_salad,True,B zero-shot,True,True,salad_fresh,False
+fresh_salad_average_0.jpg,salad_fresh,fresh_salad,True,C1 linear probe,False,False,cucumber,False
+fresh_salad_average_0.jpg,salad_fresh,fresh_salad,True,C2 ConvNeXt-T,False,False,cucumber,False
+fresh_salad_average_0.jpg,salad_fresh,fresh_salad,True,H гібрид,False,False,cucumber,False
+golubcy_big_0.jpg,holubtsi,golubcy,True,B zero-shot,False,False,pork,False
+golubcy_big_0.jpg,holubtsi,golubcy,True,C1 linear probe,False,False,pork,False
+golubcy_big_0.jpg,holubtsi,golubcy,True,C2 ConvNeXt-T,False,False,mushrooms,False
+golubcy_big_0.jpg,holubtsi,golubcy,True,H гібрид,False,False,pork,False
+golubcy_average_0.jpg,holubtsi,golubcy,True,B zero-shot,False,False,pancakes,False
+golubcy_average_0.jpg,holubtsi,golubcy,True,C1 linear probe,False,False,bread,False
+golubcy_average_0.jpg,holubtsi,golubcy,True,C2 ConvNeXt-T,False,False,mushrooms,False
+golubcy_average_0.jpg,holubtsi,golubcy,True,H гібрид,False,False,pancakes,False
+golubcy_small_0.jpg,holubtsi,golubcy,True,B zero-shot,False,False,beans,False
+golubcy_small_0.jpg,holubtsi,golubcy,True,C1 linear probe,False,False,cheese,False
+golubcy_small_0.jpg,holubtsi,golubcy,True,C2 ConvNeXt-T,False,False,white_rice,False
+golubcy_small_0.jpg,holubtsi,golubcy,True,H гібрид,False,False,beans,False
+greek_salad_average_0.jpg,greek_salad,greek_salad,True,B zero-shot,True,True,greek_salad,True
+greek_salad_average_0.jpg,greek_salad,greek_salad,True,C1 linear probe,True,True,greek_salad,True
+greek_salad_average_0.jpg,greek_salad,greek_salad,True,C2 ConvNeXt-T,True,True,greek_salad,True
+greek_salad_average_0.jpg,greek_salad,greek_salad,True,H гібрид,True,True,greek_salad,True
+greek_salad_small_0.jpg,greek_salad,greek_salad,True,B zero-shot,True,True,greek_salad,True
+greek_salad_small_0.jpg,greek_salad,greek_salad,True,C1 linear probe,True,True,greek_salad,True
+greek_salad_small_0.jpg,greek_salad,greek_salad,True,C2 ConvNeXt-T,True,True,greek_salad,True
+greek_salad_small_0.jpg,greek_salad,greek_salad,True,H гібрид,True,True,greek_salad,True
+greek_salad_big_0.jpg,greek_salad,greek_salad,True,B zero-shot,True,True,greek_salad,True
+greek_salad_big_0.jpg,greek_salad,greek_salad,True,C1 linear probe,True,True,greek_salad,True
+greek_salad_big_0.jpg,greek_salad,greek_salad,True,C2 ConvNeXt-T,True,True,greek_salad,True
+greek_salad_big_0.jpg,greek_salad,greek_salad,True,H гібрид,True,True,greek_salad,True
+icecream_big_0.jpg,ice_cream,icecream,True,B zero-shot,False,False,frozen_yogurt,True
+icecream_big_0.jpg,ice_cream,icecream,True,C1 linear probe,True,True,ice_cream,True
+icecream_big_0.jpg,ice_cream,icecream,True,C2 ConvNeXt-T,True,True,ice_cream,True
+icecream_big_0.jpg,ice_cream,icecream,True,H гібрид,True,True,ice_cream,True
+icecream_small_0.jpg,ice_cream,icecream,True,B zero-shot,False,False,banana,True
+icecream_small_0.jpg,ice_cream,icecream,True,C1 linear probe,False,True,bread,True
+icecream_small_0.jpg,ice_cream,icecream,True,C2 ConvNeXt-T,True,True,ice_cream,True
+icecream_small_0.jpg,ice_cream,icecream,True,H гібрид,False,False,banana,True
+icecream_average_0.jpg,ice_cream,icecream,True,B zero-shot,False,False,yogurt,True
+icecream_average_0.jpg,ice_cream,icecream,True,C1 linear probe,True,True,ice_cream,True
+icecream_average_0.jpg,ice_cream,icecream,True,C2 ConvNeXt-T,True,True,ice_cream,True
+icecream_average_0.jpg,ice_cream,icecream,True,H гібрид,False,False,yogurt,True
+lulya_kebab_average_0.jpg,cutlet,lulya_kebab,True,B zero-shot,False,True,beef,False
+lulya_kebab_average_0.jpg,cutlet,lulya_kebab,True,C1 linear probe,False,False,steak,False
+lulya_kebab_average_0.jpg,cutlet,lulya_kebab,True,C2 ConvNeXt-T,False,False,steak,False
+lulya_kebab_average_0.jpg,cutlet,lulya_kebab,True,H гібрид,False,False,steak,False
+lulya_kebab_small_0.jpg,cutlet,lulya_kebab,True,B zero-shot,True,True,cutlet,False
+lulya_kebab_small_0.jpg,cutlet,lulya_kebab,True,C1 linear probe,False,False,steak,False
+lulya_kebab_small_0.jpg,cutlet,lulya_kebab,True,C2 ConvNeXt-T,False,False,steak,False
+lulya_kebab_small_0.jpg,cutlet,lulya_kebab,True,H гібрид,False,False,steak,False
+lulya_kebab_big_0.jpg,cutlet,lulya_kebab,True,B zero-shot,False,True,beef,False
+lulya_kebab_big_0.jpg,cutlet,lulya_kebab,True,C1 linear probe,False,False,pork,False
+lulya_kebab_big_0.jpg,cutlet,lulya_kebab,True,C2 ConvNeXt-T,False,False,cannoli,False
+lulya_kebab_big_0.jpg,cutlet,lulya_kebab,True,H гібрид,False,False,pork,False
+mashed_potato_small_0.jpg,mashed_potatoes,mashed_potato,True,B zero-shot,True,True,mashed_potatoes,False
+mashed_potato_small_0.jpg,mashed_potatoes,mashed_potato,True,C1 linear probe,False,False,ice_cream,False
+mashed_potato_small_0.jpg,mashed_potatoes,mashed_potato,True,C2 ConvNeXt-T,False,False,hummus,False
+mashed_potato_small_0.jpg,mashed_potatoes,mashed_potato,True,H гібрид,True,True,mashed_potatoes,False
+mashed_potato_na_0.jpg,mashed_potatoes,mashed_potato,True,B zero-shot,True,True,mashed_potatoes,False
+mashed_potato_na_0.jpg,mashed_potatoes,mashed_potato,True,C1 linear probe,False,False,boiled_potatoes,False
+mashed_potato_na_0.jpg,mashed_potatoes,mashed_potato,True,C2 ConvNeXt-T,False,False,boiled_potatoes,False
+mashed_potato_na_0.jpg,mashed_potatoes,mashed_potato,True,H гібрид,False,False,boiled_potatoes,False
+mashed_potato_big_0.jpg,mashed_potatoes,mashed_potato,True,B zero-shot,True,True,mashed_potatoes,False
+mashed_potato_big_0.jpg,mashed_potatoes,mashed_potato,True,C1 linear probe,False,False,boiled_potatoes,False
+mashed_potato_big_0.jpg,mashed_potatoes,mashed_potato,True,C2 ConvNeXt-T,False,False,ice_cream,False
+mashed_potato_big_0.jpg,mashed_potatoes,mashed_potato,True,H гібрид,False,False,boiled_potatoes,False
+meatball_average_0.jpg,cutlet,meatball,True,B zero-shot,False,True,brown_rice,False
+meatball_average_0.jpg,cutlet,meatball,True,C1 linear probe,False,False,white_rice,False
+meatball_average_0.jpg,cutlet,meatball,True,C2 ConvNeXt-T,False,False,white_rice,False
+meatball_average_0.jpg,cutlet,meatball,True,H гібрид,False,False,white_rice,False
+meatball_small_0.jpg,cutlet,meatball,True,B zero-shot,True,True,cutlet,False
+meatball_small_0.jpg,cutlet,meatball,True,C1 linear probe,False,False,bread,False
+meatball_small_0.jpg,cutlet,meatball,True,C2 ConvNeXt-T,False,False,berries,False
+meatball_small_0.jpg,cutlet,meatball,True,H гібрид,True,True,cutlet,False
+meatball_big_0.jpg,cutlet,meatball,True,B zero-shot,False,False,pork,False
+meatball_big_0.jpg,cutlet,meatball,True,C1 linear probe,False,False,chicken_breast,False
+meatball_big_0.jpg,cutlet,meatball,True,C2 ConvNeXt-T,False,False,steak,False
+meatball_big_0.jpg,cutlet,meatball,True,H гібрид,False,False,pork,False
+olivie_salad_average_0.jpg,olivier_salad,olivie_salad,True,B zero-shot,True,True,olivier_salad,False
+olivie_salad_average_0.jpg,olivier_salad,olivie_salad,True,C1 linear probe,False,False,ceviche,False
+olivie_salad_average_0.jpg,olivier_salad,olivie_salad,True,C2 ConvNeXt-T,False,False,risotto,False
+olivie_salad_average_0.jpg,olivier_salad,olivie_salad,True,H гібрид,True,True,olivier_salad,False
+olivie_salad_big_0.jpg,olivier_salad,olivie_salad,True,B zero-shot,True,True,olivier_salad,False
+olivie_salad_big_0.jpg,olivier_salad,olivie_salad,True,C1 linear probe,False,False,ceviche,False
+olivie_salad_big_0.jpg,olivier_salad,olivie_salad,True,C2 ConvNeXt-T,False,False,risotto,False
+olivie_salad_big_0.jpg,olivier_salad,olivie_salad,True,H гібрид,True,True,olivier_salad,False
+olivie_salad_small_0.jpg,olivier_salad,olivie_salad,True,B zero-shot,True,True,olivier_salad,False
+olivie_salad_small_0.jpg,olivier_salad,olivie_salad,True,C1 linear probe,False,False,ceviche,False
+olivie_salad_small_0.jpg,olivier_salad,olivie_salad,True,C2 ConvNeXt-T,False,False,ceviche,False
+olivie_salad_small_0.jpg,olivier_salad,olivie_salad,True,H гібрид,True,True,olivier_salad,False
+pahlava_small_0.jpg,baklava,pahlava,True,B zero-shot,False,True,beignets,True
+pahlava_small_0.jpg,baklava,pahlava,True,C1 linear probe,False,True,bread,True
+pahlava_small_0.jpg,baklava,pahlava,True,C2 ConvNeXt-T,False,False,bread,True
+pahlava_small_0.jpg,baklava,pahlava,True,H гібрид,False,True,bread,True
+pahlava_average_0.jpg,baklava,pahlava,True,B zero-shot,True,True,baklava,True
+pahlava_average_0.jpg,baklava,pahlava,True,C1 linear probe,True,True,baklava,True
+pahlava_average_0.jpg,baklava,pahlava,True,C2 ConvNeXt-T,True,True,baklava,True
+pahlava_average_0.jpg,baklava,pahlava,True,H гібрид,True,True,baklava,True
+pizza_small_0.jpg,pizza,pizza,True,B zero-shot,True,True,pizza,True
+pizza_small_0.jpg,pizza,pizza,True,C1 linear probe,True,True,pizza,True
+pizza_small_0.jpg,pizza,pizza,True,C2 ConvNeXt-T,False,False,bread,True
+pizza_small_0.jpg,pizza,pizza,True,H гібрид,True,True,pizza,True
+pizza_average_0.jpg,pizza,pizza,True,B zero-shot,True,True,pizza,True
+pizza_average_0.jpg,pizza,pizza,True,C1 linear probe,True,True,pizza,True
+pizza_average_0.jpg,pizza,pizza,True,C2 ConvNeXt-T,True,True,pizza,True
+pizza_average_0.jpg,pizza,pizza,True,H гібрид,True,True,pizza,True
+pizza_big_0.jpg,pizza,pizza,True,B zero-shot,True,True,pizza,True
+pizza_big_0.jpg,pizza,pizza,True,C1 linear probe,True,True,pizza,True
+pizza_big_0.jpg,pizza,pizza,True,C2 ConvNeXt-T,False,True,omelette,True
+pizza_big_0.jpg,pizza,pizza,True,H гібрид,True,True,pizza,True
+plov_big_0.jpg,plov,plov,True,B zero-shot,True,True,plov,False
+plov_big_0.jpg,plov,plov,True,C1 linear probe,False,False,white_rice,False
+plov_big_0.jpg,plov,plov,True,C2 ConvNeXt-T,False,False,fried_rice,False
+plov_big_0.jpg,plov,plov,True,H гібрид,False,False,white_rice,False
+plov_small_0.jpg,plov,plov,True,B zero-shot,False,False,brown_rice,False
+plov_small_0.jpg,plov,plov,True,C1 linear probe,False,False,white_rice,False
+plov_small_0.jpg,plov,plov,True,C2 ConvNeXt-T,False,False,white_rice,False
+plov_small_0.jpg,plov,plov,True,H гібрид,False,False,white_rice,False
+plov_average_0.jpg,plov,plov,True,B zero-shot,True,True,plov,False
+plov_average_0.jpg,plov,plov,True,C1 linear probe,False,False,white_rice,False
+plov_average_0.jpg,plov,plov,True,C2 ConvNeXt-T,False,False,fried_rice,False
+plov_average_0.jpg,plov,plov,True,H гібрид,False,False,white_rice,False
+quesadilla_big_0.jpg,chicken_quesadilla,quesadilla,True,B zero-shot,True,True,chicken_quesadilla,True
+quesadilla_big_0.jpg,chicken_quesadilla,quesadilla,True,C1 linear probe,False,True,breakfast_burrito,True
+quesadilla_big_0.jpg,chicken_quesadilla,quesadilla,True,C2 ConvNeXt-T,False,True,peking_duck,True
+quesadilla_big_0.jpg,chicken_quesadilla,quesadilla,True,H гібрид,True,True,chicken_quesadilla,True
+quesadilla_small_0.jpg,chicken_quesadilla,quesadilla,True,B zero-shot,True,True,chicken_quesadilla,True
+quesadilla_small_0.jpg,chicken_quesadilla,quesadilla,True,C1 linear probe,True,True,chicken_quesadilla,True
+quesadilla_small_0.jpg,chicken_quesadilla,quesadilla,True,C2 ConvNeXt-T,True,True,chicken_quesadilla,True
+quesadilla_small_0.jpg,chicken_quesadilla,quesadilla,True,H гібрид,True,True,chicken_quesadilla,True
+quesadilla_average_0.jpg,chicken_quesadilla,quesadilla,True,B zero-shot,True,True,chicken_quesadilla,True
+quesadilla_average_0.jpg,chicken_quesadilla,quesadilla,True,C1 linear probe,True,True,chicken_quesadilla,True
+quesadilla_average_0.jpg,chicken_quesadilla,quesadilla,True,C2 ConvNeXt-T,True,True,chicken_quesadilla,True
+quesadilla_average_0.jpg,chicken_quesadilla,quesadilla,True,H гібрид,True,True,chicken_quesadilla,True
+ramen_small_0.jpg,ramen,ramen,True,B zero-shot,True,True,ramen,True
+ramen_small_0.jpg,ramen,ramen,True,C1 linear probe,True,True,ramen,True
+ramen_small_0.jpg,ramen,ramen,True,C2 ConvNeXt-T,True,True,ramen,True
+ramen_small_0.jpg,ramen,ramen,True,H гібрид,True,True,ramen,True
+ramen_big_0.jpg,ramen,ramen,True,B zero-shot,True,True,ramen,True
+ramen_big_0.jpg,ramen,ramen,True,C1 linear probe,True,True,ramen,True
+ramen_big_0.jpg,ramen,ramen,True,C2 ConvNeXt-T,True,True,ramen,True
+ramen_big_0.jpg,ramen,ramen,True,H гібрид,True,True,ramen,True
+ramen_average_0.jpg,ramen,ramen,True,B zero-shot,True,True,ramen,True
+ramen_average_0.jpg,ramen,ramen,True,C1 linear probe,True,True,ramen,True
+ramen_average_0.jpg,ramen,ramen,True,C2 ConvNeXt-T,False,True,pho,True
+ramen_average_0.jpg,ramen,ramen,True,H гібрид,True,True,ramen,True
+rice_big_0.jpg,white_rice,rice,True,B zero-shot,True,True,white_rice,True
+rice_big_0.jpg,white_rice,rice,True,C1 linear probe,True,True,white_rice,True
+rice_big_0.jpg,white_rice,rice,True,C2 ConvNeXt-T,True,True,white_rice,True
+rice_big_0.jpg,white_rice,rice,True,H гібрид,True,True,white_rice,True
+rice_small_0.jpg,white_rice,rice,True,B zero-shot,False,True,brown_rice,True
+rice_small_0.jpg,white_rice,rice,True,C1 linear probe,True,True,white_rice,True
+rice_small_0.jpg,white_rice,rice,True,C2 ConvNeXt-T,True,True,white_rice,True
+rice_small_0.jpg,white_rice,rice,True,H гібрид,True,True,white_rice,True
+rice_average_0.jpg,white_rice,rice,True,B zero-shot,True,True,white_rice,True
+rice_average_0.jpg,white_rice,rice,True,C1 linear probe,True,True,white_rice,True
+rice_average_0.jpg,white_rice,rice,True,C2 ConvNeXt-T,True,True,white_rice,True
+rice_average_0.jpg,white_rice,rice,True,H гібрид,True,True,white_rice,True
+rice_porridge_small_0.jpg,porridge,rice_porridge,True,B zero-shot,False,False,white_rice,False
+rice_porridge_small_0.jpg,porridge,rice_porridge,True,C1 linear probe,False,False,white_rice,False
+rice_porridge_small_0.jpg,porridge,rice_porridge,True,C2 ConvNeXt-T,False,False,white_rice,False
+rice_porridge_small_0.jpg,porridge,rice_porridge,True,H гібрид,False,False,white_rice,False
+rice_porridge_average_0.jpg,porridge,rice_porridge,True,B zero-shot,False,False,white_rice,False
+rice_porridge_average_0.jpg,porridge,rice_porridge,True,C1 linear probe,False,False,white_rice,False
+rice_porridge_average_0.jpg,porridge,rice_porridge,True,C2 ConvNeXt-T,False,False,white_rice,False
+rice_porridge_average_0.jpg,porridge,rice_porridge,True,H гібрид,False,False,white_rice,False
+rice_porridge_big_0.jpg,porridge,rice_porridge,True,B zero-shot,False,True,white_rice,False
+rice_porridge_big_0.jpg,porridge,rice_porridge,True,C1 linear probe,False,False,white_rice,False
+rice_porridge_big_0.jpg,porridge,rice_porridge,True,C2 ConvNeXt-T,False,False,white_rice,False
+rice_porridge_big_0.jpg,porridge,rice_porridge,True,H гібрид,False,False,white_rice,False
+samsa_big_0.jpg,samosa,samsa,True,B zero-shot,False,False,pork,True
+samsa_big_0.jpg,samosa,samsa,True,C1 linear probe,False,False,chicken_breast,True
+samsa_big_0.jpg,samosa,samsa,True,C2 ConvNeXt-T,False,False,bread,True
+samsa_big_0.jpg,samosa,samsa,True,H гібрид,False,False,pork,True
+samsa_small_0.jpg,samosa,samsa,True,B zero-shot,True,True,samosa,True
+samsa_small_0.jpg,samosa,samsa,True,C1 linear probe,False,True,bread,True
+samsa_small_0.jpg,samosa,samsa,True,C2 ConvNeXt-T,False,True,bread,True
+samsa_small_0.jpg,samosa,samsa,True,H гібрид,False,True,bread,True
+samsa_average_0.jpg,samosa,samsa,True,B zero-shot,False,False,apple_pie,True
+samsa_average_0.jpg,samosa,samsa,True,C1 linear probe,False,False,bread,True
+samsa_average_0.jpg,samosa,samsa,True,C2 ConvNeXt-T,False,False,bread,True
+samsa_average_0.jpg,samosa,samsa,True,H гібрид,False,False,bread,True
+sausage_small_0.jpg,sausage,sausage,True,B zero-shot,False,True,hot_dog,True
+sausage_small_0.jpg,sausage,sausage,True,C1 linear probe,True,True,sausage,True
+sausage_small_0.jpg,sausage,sausage,True,C2 ConvNeXt-T,False,True,ice_cream,True
+sausage_small_0.jpg,sausage,sausage,True,H гібрид,True,True,sausage,True
+sausage_average_0.jpg,sausage,sausage,True,B zero-shot,True,True,sausage,True
+sausage_average_0.jpg,sausage,sausage,True,C1 linear probe,True,True,sausage,True
+sausage_average_0.jpg,sausage,sausage,True,C2 ConvNeXt-T,False,True,cucumber,True
+sausage_average_0.jpg,sausage,sausage,True,H гібрид,True,True,sausage,True
+sausage_big_0.jpg,sausage,sausage,True,B zero-shot,True,True,sausage,True
+sausage_big_0.jpg,sausage,sausage,True,C1 linear probe,True,True,sausage,True
+sausage_big_0.jpg,sausage,sausage,True,C2 ConvNeXt-T,False,False,chicken_quesadilla,True
+sausage_big_0.jpg,sausage,sausage,True,H гібрид,True,True,sausage,True
+syrniki_small_0.jpg,syrnyky,syrniki,True,B zero-shot,False,True,deruny,False
+syrniki_small_0.jpg,syrnyky,syrniki,True,C1 linear probe,False,False,boiled_potatoes,False
+syrniki_small_0.jpg,syrnyky,syrniki,True,C2 ConvNeXt-T,False,False,boiled_egg,False
+syrniki_small_0.jpg,syrnyky,syrniki,True,H гібрид,False,False,boiled_potatoes,False
+syrniki_average_0.jpg,syrnyky,syrniki,True,B zero-shot,False,True,deruny,False
+syrniki_average_0.jpg,syrnyky,syrniki,True,C1 linear probe,False,False,boiled_potatoes,False
+syrniki_average_0.jpg,syrnyky,syrniki,True,C2 ConvNeXt-T,False,False,boiled_potatoes,False
+syrniki_average_0.jpg,syrnyky,syrniki,True,H гібрид,False,False,boiled_potatoes,False
+syrniki_big_0.jpg,syrnyky,syrniki,True,B zero-shot,False,False,pork,False
+syrniki_big_0.jpg,syrnyky,syrniki,True,C1 linear probe,False,False,bread,False
+syrniki_big_0.jpg,syrnyky,syrniki,True,C2 ConvNeXt-T,False,False,steak,False
+syrniki_big_0.jpg,syrnyky,syrniki,True,H гібрид,False,False,pork,False
+tiramisu_big_0.jpg,tiramisu,tiramisu,True,B zero-shot,True,True,tiramisu,True
+tiramisu_big_0.jpg,tiramisu,tiramisu,True,C1 linear probe,True,True,tiramisu,True
+tiramisu_big_0.jpg,tiramisu,tiramisu,True,C2 ConvNeXt-T,True,True,tiramisu,True
+tiramisu_big_0.jpg,tiramisu,tiramisu,True,H гібрид,True,True,tiramisu,True
+tiramisu_average_0.jpg,tiramisu,tiramisu,True,B zero-shot,True,True,tiramisu,True
+tiramisu_average_0.jpg,tiramisu,tiramisu,True,C1 linear probe,True,True,tiramisu,True
+tiramisu_average_0.jpg,tiramisu,tiramisu,True,C2 ConvNeXt-T,True,True,tiramisu,True
+tiramisu_average_0.jpg,tiramisu,tiramisu,True,H гібрид,True,True,tiramisu,True
+tiramisu_small_0.jpg,tiramisu,tiramisu,True,B zero-shot,False,True,cheesecake,True
+tiramisu_small_0.jpg,tiramisu,tiramisu,True,C1 linear probe,True,True,tiramisu,True
+tiramisu_small_0.jpg,tiramisu,tiramisu,True,C2 ConvNeXt-T,True,True,tiramisu,True
+tiramisu_small_0.jpg,tiramisu,tiramisu,True,H гібрид,True,True,tiramisu,True
+vinegret_small_0.jpg,vinegret,vinegret,True,B zero-shot,True,True,vinegret,False
+vinegret_small_0.jpg,vinegret,vinegret,True,C1 linear probe,False,False,berries,False
+vinegret_small_0.jpg,vinegret,vinegret,True,C2 ConvNeXt-T,False,False,berries,False
+vinegret_small_0.jpg,vinegret,vinegret,True,H гібрид,True,True,vinegret,False
+vinegret_big_0.jpg,vinegret,vinegret,True,B zero-shot,True,True,vinegret,False
+vinegret_big_0.jpg,vinegret,vinegret,True,C1 linear probe,False,False,beet_salad,False
+vinegret_big_0.jpg,vinegret,vinegret,True,C2 ConvNeXt-T,False,False,beet_salad,False
+vinegret_big_0.jpg,vinegret,vinegret,True,H гібрид,True,True,vinegret,False
+vinegret_average_0.jpg,vinegret,vinegret,True,B zero-shot,True,True,vinegret,False
+vinegret_average_0.jpg,vinegret,vinegret,True,C1 linear probe,False,False,cabbage,False
+vinegret_average_0.jpg,vinegret,vinegret,True,C2 ConvNeXt-T,False,False,berries,False
+vinegret_average_0.jpg,vinegret,vinegret,True,H гібрид,True,True,vinegret,False

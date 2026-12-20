@@ -1,0 +1,5 @@
+case,policy,gt_g,pred_g,items
+carrot+cauliflower+melon (app),off,215.0,15.1,"carrot 15 g (relief, h̄=0.10 cm, A=257 cm², t=1.5)"
+carrot+cauliflower+melon (app),floor r=0.5,215.0,115.9,"carrot 116 g (prior, h̄=0.10 cm, A=257 cm², t=1.5)"
+FPB pizza_average_0,off,123.0,9.1,"pizza 7 g (relief, h̄=0.12 cm, A=97 cm², t=1.0); pizza 2 g (relief, h̄=0.04 cm, A=100 cm², t=1.0)"
+FPB pizza_average_0,floor r=0.5,123.0,54.1,"pizza 27 g (prior, h̄=0.12 cm, A=97 cm², t=1.0); pizza 27 g (prior, h̄=0.04 cm, A=100 cm², t=1.0)"

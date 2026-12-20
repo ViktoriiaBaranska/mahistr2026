@@ -1,0 +1,83 @@
+# FoodEstimation — local infrastructure.
+# Dev (backend/frontend run from source):  docker compose up -d db
+# Whole system in Docker:                  docker compose up -d --build      -> http://localhost:3000
+# Stop:   docker compose down          (DB data stays in the named volume)
+# Wipe:   docker compose down -v
+#
+# backend needs: NVIDIA GPU visible to Docker (Docker Desktop + WSL2 + NVIDIA driver), ./models (own weights,
+# SAM) and the HuggingFace cache with Depth Pro / Grounding DINO / SigLIP 2 (HF_CACHE, default ~/.cache/huggingface).
+# Details: docs/09-docker.md
+
+name: foodestimation
+
+services:
+  db:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: ${DB_NAME:-foodest}
+      MYSQL_USER: ${DB_USER:-foodest}
+      MYSQL_PASSWORD: ${DB_PASSWORD:-foodest}
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-root}
+      TZ: Europe/Kyiv
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci"]
+    ports:
+      # 3307 on host: 3306 is taken by the standalone `mysql` container
+      - "${DB_PORT:-3307}:3306"
+    volumes:
+      - db_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-p${DB_ROOT_PASSWORD:-root}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    image: foodestimation-backend
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      DATABASE_URL: mysql+pymysql://${DB_USER:-foodest}:${DB_PASSWORD:-foodest}@db:3306/${DB_NAME:-foodest}?charset=utf8mb4
+      FRONTEND_URL: ${FRONTEND_URL:-http://localhost:3000}
+      CORS_ORIGINS: '["http://localhost:3000","http://localhost:5173"]'
+      HF_OFFLINE: ${HF_OFFLINE:-true}
+      ML_PRELOAD: ${ML_PRELOAD:-true}
+    ports:
+      - "${BACKEND_PORT:-8000}:8000"
+    volumes:
+      - ./data/uploads:/app/data/uploads
+      - ./models:/app/models:ro
+      - ${HF_CACHE:-~/.cache/huggingface}:/root/.cache/huggingface
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    depends_on:
+      db:
+        condition: service_healthy
+
+  frontend:
+    build: ./frontend
+    image: foodestimation-frontend
+    restart: unless-stopped
+    ports:
+      - "${FRONTEND_PORT:-3000}:80"
+    depends_on: [backend]
+
+  adminer:
+    image: adminer:latest
+    profiles: ["tools"]          # docker compose --profile tools up -d adminer
+    ports:
+      - "8081:8080"
+    depends_on: [db]
+
+volumes:
+  db_data:

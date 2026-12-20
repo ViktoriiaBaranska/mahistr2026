@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "foodest-backend"
+version = "0.1.0"
+description = "FoodEstimation REST API (FastAPI)"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.30",
+  "sqlalchemy>=2.0",
+  "alembic>=1.13",
+  "pymysql>=1.1",
+  "cryptography",
+  "pydantic-settings>=2.4",
+  "bcrypt>=4.1",
+  "pyjwt>=2.8",
+  "python-multipart>=0.0.9",
+  "email-validator>=2.1",
+  "pillow>=10",
+]
+# The ML pipeline is the sibling package `foodest` (pip install -e ml); it is imported lazily, so the API
+# also starts without it (ML_ENABLED=false) — useful for frontend work and tests.
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "httpx>=0.27"]
+
+[tool.setuptools.packages.find]
+# only the `app` package; migrations/, postman/, tests/ are not part of the distribution
+include = ["app*"]
+exclude = ["migrations*", "postman*", "tests*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

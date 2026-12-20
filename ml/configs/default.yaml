@@ -1,0 +1,17 @@
+# Default pipeline v1 (no training required). See docs/03-target-architecture.md
+max_side: 1024
+depth_model: depthpro            # depthpro | small | base | large (Depth Anything V2 Metric Indoor)
+detector: IDEA-Research/grounding-dino-tiny
+sam: sam/sam2.1_t.pt              # relative to models_dir (falls back to ultralytics auto-download)
+prompt: "food. plate. bowl."
+box_threshold: 0.30
+classifier: "zeroshot:google/siglip2-base-patch16-224"   # variant B; or an HF classifier, e.g. nateraw/food (Food-101)
+classifier_head: classifier/siglip2_c3_head.npz   # C3 (R-013): zero-shot-initialised head, all 172 classes, + FPB train
+# classifier_head: classifier/siglip2_linear_head.npz   # C1 / hybrid H (R-009); worse on real photos (R-010)
+classifier_tau: 0.0                                   # C3 covers all classes -> always use the head (C1 hybrid used 0.35)
+volume_method: elevation_grid     # elevation_grid | delaunay_alpha
+cell_mm: 2.0
+relief_fallback: floor            # R-012: volume >= relief_ratio * footprint area * class thickness (flat / inverted relief)
+relief_ratio: 0.5                 # chosen on Nutrition5k (dev), checked on FPB + ECUSTFD (notebook 11)
+mass_correction: mass_correction/e_ridge_v1.json   # variant E (R-015), applied only when the plate diameter is NOT given
+models_dir: ../../models            # relative to this file

@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "foodest"
+version = "0.1.0"
+description = "Food volume & calorie estimation from a single photo (segmentation + metric depth + 3D geometry)"
+requires-python = ">=3.11,<3.13"
+# torch / torchvision are installed separately (CUDA wheels):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+dependencies = [
+  "numpy>=1.26,<3",
+  "scipy>=1.11",
+  "opencv-python>=4.9",
+  "pillow>=10",
+  "pyyaml>=6",
+  "transformers>=4.45",
+  "huggingface_hub>=0.24",
+  "ultralytics>=8.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ipykernel", "matplotlib", "plotly", "pandas", "nbformat", "nbconvert", "nbclient", "python-calamine"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+foodest = ["nutrition/*.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

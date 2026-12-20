@@ -1,0 +1,52 @@
+# env / secrets
+.env
+*.env
+!.env.example
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+
+# node
+node_modules/
+frontend/build/
+frontend/dist/
+
+# data & model weights (stored locally, see models/README.md, data/README.md)
+data/*
+!data/README.md
+models/*
+!models/README.md
+uploads/
+*.h5
+*.hdf5
+*.keras
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+
+# eval outputs that are large (small csv/png results are kept)
+eval/runs/
+
+# legacy: AlexGraikos clone has own .git; vendored yolov5 copy; big artifacts
+_legacy/food_volume_estimation/
+_legacy/FoodCalorieEstimation/backend/app/segm/yolov5/
+_legacy/**/*.ipynb
+_legacy/**/*.log
+
+# misc
+.DS_Store
+.vscode/
+.idea/
+*.zip
+
+# historical notebooks (large, not used)
+notebooks/_old/*.ipynb

@@ -1,0 +1,130 @@
+dish,label,conf,gt_ingredients,hit
+dish_1557936555,scrambled_eggs,0.9868821501731873,eggs,True
+dish_1557937157,scrambled_eggs,0.9916101098060608,strawberries; broccoli; raspberries; eggs; bacon,True
+dish_1557937157,scrambled_eggs,0.93060702085495,strawberries; broccoli; raspberries; eggs; bacon,True
+dish_1558030289,melon,0.920285165309906,honeydew melons,True
+dish_1558110297,berries,0.6518300175666809,berries,True
+dish_1558110297,grapes,0.17781950533390045,berries,False
+dish_1558110297,blueberries,0.3396887183189392,berries,False
+dish_1558110297,apple,0.3993285298347473,berries,False
+dish_1558110297,berries,0.5940539836883545,berries,True
+dish_1558110297,blueberries,0.7567301392555237,berries,False
+dish_1558110297,strawberries,0.6952962279319763,berries,False
+dish_1558376734,sweet_potato,0.41047465801239014,sausage,False
+dish_1558376734,chocolate_cake,0.13342013955116272,sausage,False
+dish_1558376734,cutlet,0.08708930760622025,sausage,False
+dish_1558376734,sausage,0.15339121222496033,sausage,True
+dish_1558376734,cutlet,0.44265270233154297,sausage,False
+dish_1558376734,cutlet,0.6285051107406616,sausage,False
+dish_1558639876,carrot,0.8352704644203186,carrot; cantaloupe; cauliflower,True
+dish_1558720133,cauliflower,0.9938062429428101,cauliflower,True
+dish_1558720236,apple,0.9841290712356567,apple; carrot; cauliflower; almonds,True
+dish_1558720236,carrot,0.9331690073013306,apple; carrot; cauliflower; almonds,True
+dish_1558720236,nuts,0.7165493369102478,apple; carrot; cauliflower; almonds,False
+dish_1559233570,strawberries,0.953024685382843,strawberries,True
+dish_1559233570,strawberries,0.8856557607650757,strawberries,True
+dish_1559233570,strawberries,0.774250864982605,strawberries,True
+dish_1559233570,strawberries,0.8761377334594727,strawberries,True
+dish_1559233756,cheese_plate,0.12005934864282608,strawberries; bacon; sweet potato; pineapple,False
+dish_1559239256,orange,0.9993292093276978,orange,True
+dish_1559578599,bacon,0.1976422220468521,bacon; strawberries; sweet potato,True
+dish_1559841979,broccoli,0.9741322994232178,broccoli; mandarin oranges,True
+dish_1559841979,broccoli,0.6866357326507568,broccoli; mandarin oranges,True
+dish_1559841979,broccoli,0.9842295050621033,broccoli; mandarin oranges,True
+dish_1559841979,orange,0.933527410030365,broccoli; mandarin oranges,True
+dish_1559841979,orange,0.5497425198554993,broccoli; mandarin oranges,True
+dish_1559844272,almonds,0.960921585559845,almonds,True
+dish_1559849053,almonds,0.6323380470275879,grapes; almonds,True
+dish_1559849053,almonds,0.717310905456543,grapes; almonds,True
+dish_1559850338,broccoli,0.22245827317237854,almonds; orange; broccoli,True
+dish_1559850338,orange,0.7455827593803406,almonds; orange; broccoli,True
+dish_1559850338,almonds,0.9495605826377869,almonds; orange; broccoli,True
+dish_1559934477,caesar_salad,0.9957560896873474,caesar salad,True
+dish_1560203424,chocolate_cake,0.746105432510376,pepperoni pizza; brownies,False
+dish_1560203424,pizza,0.9754697680473328,pepperoni pizza; brownies,True
+dish_1560367904,apple,0.5514948964118958,olive oil; garlic; salt; green onions; onions; fish; country rice,False
+dish_1560367904,fish,0.5176726579666138,olive oil; garlic; salt; green onions; onions; fish; country rice,True
+dish_1560367926,fish,0.5333311557769775,onions; fish; garlic; salt; green onions; olive oil; pizza; country rice,True
+dish_1560367926,pizza,0.9470441937446594,onions; fish; garlic; salt; green onions; olive oil; pizza; country rice,True
+dish_1560445004,bell_pepper,0.3802599310874939,bell peppers; olive oil; mustard; cucumbers; vinegar; watermelon; scrambled eggs; bok choy; bacon; salt; garlic; honeydew melons; pineapple; yam; radishes,True
+dish_1560526472,mixed_greens,0.6179633140563965,salt; carrot; tomatoes; olive oil; almonds; mustard; parsley; mustard greens; vinegar; blueberries; spinach (raw); cucumbers; berries; garlic,True
+dish_1560526490,mixed_greens,0.711435079574585,parsley; cucumbers; blueberries; mustard greens; almonds; olive oil; mustard; spinach (raw); pineapple; salt; carrot; tomatoes; garlic; berries; vinegar,True
+dish_1560801797,chocolate_cake,0.5672968029975891,olive oil; squash; salt; cauliflower,False
+dish_1560801797,deruny,0.3871288299560547,olive oil; squash; salt; cauliflower,False
+dish_1560801797,samosa,0.3155047595500946,olive oil; squash; salt; cauliflower,False
+dish_1560801797,cauliflower,0.6843404173851013,olive oil; squash; salt; cauliflower,True
+dish_1560801797,cauliflower,0.7720630764961243,olive oil; squash; salt; cauliflower,True
+dish_1560801829,cauliflower,0.39331182837486267,squash; olive oil; pepperoni pizza; salt; cauliflower,True
+dish_1560801829,pizza,0.6859883069992065,squash; olive oil; pepperoni pizza; salt; cauliflower,True
+dish_1560975517,broccoli,0.9891886711120605,broccoli; caesar salad,True
+dish_1560975517,caesar_salad,0.7256894707679749,broccoli; caesar salad,True
+dish_1560975628,broccoli,0.99210524559021,broccoli; hominy; olive oil; bell peppers; garlic; parsley; caesar salad; jalapenos; cabbage; wheat berry; tomatoes; chili; lime; salt; cheese pizza; lemon juice; chicken thighs,True
+dish_1560975628,pizza,0.49063554406166077,broccoli; hominy; olive oil; bell peppers; garlic; parsley; caesar salad; jalapenos; cabbage; wheat berry; tomatoes; chili; lime; salt; cheese pizza; lemon juice; chicken thighs,True
+dish_1560975628,brown_rice,0.31934666633605957,broccoli; hominy; olive oil; bell peppers; garlic; parsley; caesar salad; jalapenos; cabbage; wheat berry; tomatoes; chili; lime; salt; cheese pizza; lemon juice; chicken thighs,False
+dish_1560975628,caesar_salad,0.69924396276474,broccoli; hominy; olive oil; bell peppers; garlic; parsley; caesar salad; jalapenos; cabbage; wheat berry; tomatoes; chili; lime; salt; cheese pizza; lemon juice; chicken thighs,True
+dish_1561405356,broccoli,0.9352457523345947,ginger; vinegar; olive oil; garlic; soy sauce; broccoli; green onions; salt; chicken; white rice; spinach (raw); green beans,True
+dish_1561405356,broccoli,0.9788383841514587,ginger; vinegar; olive oil; garlic; soy sauce; broccoli; green onions; salt; chicken; white rice; spinach (raw); green beans,True
+dish_1561405356,chicken_breast,0.29375407099723816,ginger; vinegar; olive oil; garlic; soy sauce; broccoli; green onions; salt; chicken; white rice; spinach (raw); green beans,True
+dish_1561574394,mixed_greens,0.5528056025505066,walnuts; caesar salad; mustard; olive oil; vinegar; blueberries; chard; arugula; pepper; salt,False
+dish_1561574456,pizza,0.7277862429618835,caesar salad; walnuts; cheese pizza; salt; mustard; vinegar; blueberries; arugula; chard; olive oil; pepper; cauliflower,True
+dish_1561574456,mixed_greens,0.2151833474636078,caesar salad; walnuts; cheese pizza; salt; mustard; vinegar; blueberries; arugula; chard; olive oil; pepper; cauliflower,False
+dish_1562009810,brown_rice,0.9845063090324402,brown rice,True
+dish_1562691000,broccoli,0.9081776142120361,olive oil; pineapple; berries; broccoli; scrambled eggs,True
+dish_1562691000,scrambled_eggs,0.9314568042755127,olive oil; pineapple; berries; broccoli; scrambled eggs,True
+dish_1562774180,mixed_greens,0.45864802598953247,cantaloupe; raspberries; blackberries; mixed greens; roasted potatoes; granola; vinaigrette; berries,True
+dish_1563208439,strawberries,0.6896037459373474,raspberries; chicken apple sausage,False
+dish_1563208439,berries,0.41616153717041016,raspberries; chicken apple sausage,False
+dish_1563208439,crab_cakes,0.4188227355480194,raspberries; chicken apple sausage,False
+dish_1563208439,cup_cakes,0.5710350275039673,raspberries; chicken apple sausage,False
+dish_1563208439,strawberries,0.41251322627067566,raspberries; chicken apple sausage,False
+dish_1563208439,cutlet,0.29165950417518616,raspberries; chicken apple sausage,False
+dish_1563208439,cup_cakes,0.22268836200237274,raspberries; chicken apple sausage,False
+dish_1563208439,crab_cakes,0.2346457690000534,raspberries; chicken apple sausage,False
+dish_1563221054,mixed_greens,0.23875431716442108,chicken breast; cherry tomatoes; vinegar; white rice; pork; wheat berry; spinach (raw); onions; zucchini; parsley; rosemary; olive oil; parmesan cheese; thyme; mustard; arugula; cranberries; garlic; salt; apple,False
+dish_1563305513,pizza,0.6870319843292236,cheese pizza,True
+dish_1563389600,caprese_salad,0.31313222646713257,grilled chicken; cherry tomatoes,False
+dish_1563565354,fish,0.37875062227249146,shallots; fish; corn on the cob; mushroom; ground turkey; cream; olive oil; thyme; onions; lemon juice; salt; parsley; carrot; white rice; cherry tomatoes; eggs; chard; wheat berry; kale; celery; chive; garlic,True
+dish_1563565354,corn,0.983253002166748,shallots; fish; corn on the cob; mushroom; ground turkey; cream; olive oil; thyme; onions; lemon juice; salt; parsley; carrot; white rice; cherry tomatoes; eggs; chard; wheat berry; kale; celery; chive; garlic,True
+dish_1563565354,garlic_bread,0.08268149942159653,shallots; fish; corn on the cob; mushroom; ground turkey; cream; olive oil; thyme; onions; lemon juice; salt; parsley; carrot; white rice; cherry tomatoes; eggs; chard; wheat berry; kale; celery; chive; garlic,True
+dish_1563565415,mixed_greens,0.11077996343374252,lemon juice; parsley; cherry tomatoes; eggs; corn on the cob; mushroom; thyme; kale; carrot; garlic; bok choy; fish; shallots; ground turkey; cream; onions; celery; olive oil; wheat berry; chive; chard; salt; white rice,False
+dish_1563565454,mixed_greens,0.3090966045856476,carrot; cherry tomatoes; fish; chard; mushroom; wheat berry; ground turkey; thyme; bok choy; lemon juice; kale; arugula; salt; pecans; blueberries; mustard; eggs; corn on the cob; vinegar; cream; onions; celery; olive oil; parsley; chive; shallots; garlic; white rice,False
+dish_1563996485,mixed_greens,0.49451544880867004,salt; pepper; blueberries; chard; arugula; vinegar; mustard; olive oil; walnuts; roasted potatoes; cauliflower,False
+dish_1564588889,blueberries,0.6717065572738647,egg whites; blueberries; greek yogurt; chia seeds; milk,True
+dish_1564588919,blueberries,0.28356119990348816,milk; greek yogurt; egg whites; blueberries; sweet potato; olive oil; chia seeds,True
+dish_1564773826,tomato,0.5397396087646484,cherry tomatoes,False
+dish_1564773826,cherry_tomatoes,0.8225632905960083,cherry tomatoes,True
+dish_1564773826,cherry_tomatoes,0.7295281887054443,cherry tomatoes,True
+dish_1564773826,cherry_tomatoes,0.3495582044124603,cherry tomatoes,True
+dish_1564773826,cherry_tomatoes,0.7451621890068054,cherry tomatoes,True
+dish_1564773826,cherry_tomatoes,0.5859106183052063,cherry tomatoes,True
+dish_1564773826,cherry_tomatoes,0.6049766540527344,cherry tomatoes,True
+dish_1564773826,fish,0.15895113348960876,cherry tomatoes,False
+dish_1565020926,berries,0.7701516151428223,olive oil; sweet potato; grapes; berries; greek yogurt; egg whites; chia seeds; milk; bacon,True
+dish_1565117463,tacos,0.6045405864715576,caesar salad; cheese pizza,False
+dish_1565117463,pizza,0.9371005892753601,caesar salad; cheese pizza,True
+dish_1565117463,pizza,0.7445473670959473,caesar salad; cheese pizza,True
+dish_1565117463,pizza,0.8114962577819824,caesar salad; cheese pizza,True
+dish_1565117463,caesar_salad,0.5480353236198425,caesar salad; cheese pizza,True
+dish_1565123816,pizza,0.7168838977813721,vinegar; millet; bok choy; beef; cheese pizza; salt; spinach (cooked); shallots; onions; olive oil,True
+dish_1565123816,steak,0.31940680742263794,vinegar; millet; bok choy; beef; cheese pizza; salt; spinach (cooked); shallots; onions; olive oil,False
+dish_1565638599,fish,0.9202494025230408,parmesan cheese; arugula; white rice; garlic; parsley; onions; olive oil; green beans; pork; wheat berry; spinach (raw); chicken breast; cherry tomatoes; quinoa; salt; rosemary; zucchini; thyme,False
+dish_1565638599,quinoa,0.7359006404876709,parmesan cheese; arugula; white rice; garlic; parsley; onions; olive oil; green beans; pork; wheat berry; spinach (raw); chicken breast; cherry tomatoes; quinoa; salt; rosemary; zucchini; thyme,True
+dish_1565638599,green_beans,0.4686458110809326,parmesan cheese; arugula; white rice; garlic; parsley; onions; olive oil; green beans; pork; wheat berry; spinach (raw); chicken breast; cherry tomatoes; quinoa; salt; rosemary; zucchini; thyme,True
+dish_1565898158,fish,0.9956010580062866,cilantro; ginger; spinach (raw); jalapenos; lemon juice; lime; salt; onions; shallots; garlic; salmon; green beans; brown rice; olive oil; chili,False
+dish_1565898158,fish,0.8714628219604492,cilantro; ginger; spinach (raw); jalapenos; lemon juice; lime; salt; onions; shallots; garlic; salmon; green beans; brown rice; olive oil; chili,False
+dish_1565898193,green_beans,0.46837204694747925,brown rice; jalapenos; green beans; salmon; vinaigrette; olives; cilantro; lime; garlic; lemon juice; bell peppers; olive oil; feta cheese; spinach (raw); ginger; cherry tomatoes; shallots; chili; salt; lettuce; onions; cucumbers,True
+dish_1565898361,carrot,0.7283614873886108,brown rice; ginger; vinegar; beef; salmon; spinach (cooked); millet; lime; onions; spinach (raw); jalapenos; bok choy; shallots; garlic; chili; cilantro; salt; lemon juice; olive oil,False
+dish_1565898361,beef_carpaccio,0.2150581330060959,brown rice; ginger; vinegar; beef; salmon; spinach (cooked); millet; lime; onions; spinach (raw); jalapenos; bok choy; shallots; garlic; chili; cilantro; salt; lemon juice; olive oil,True
+dish_1565898361,beef,0.33678746223449707,brown rice; ginger; vinegar; beef; salmon; spinach (cooked); millet; lime; onions; spinach (raw); jalapenos; bok choy; shallots; garlic; chili; cilantro; salt; lemon juice; olive oil,True
+dish_1565974409,bacon,0.9160667061805725,chicken apple sausage; bacon,True
+dish_1566589933,ceviche,0.3484296500682831,tofu,False
+dish_1566838286,pineapple,0.382491797208786,pineapple,True
+dish_1566838351,berries,0.8025674223899841,berries; watermelon; pineapple,True
+dish_1566851584,pizza,0.9079667925834656,caesar salad; cheese pizza,True
+dish_1566851584,caesar_salad,0.9845557808876038,caesar salad; cheese pizza,True
+dish_1567007814,berries,0.9068694114685059,pineapple; berries; raspberries; cantaloupe,True
+dish_1567007848,berries,0.8641442060470581,watermelon; raspberries; berries; cantaloupe; pineapple,True
+dish_1568305225,spinach,0.8672095537185669,bell peppers; garlic; salt; cucumbers; mustard; olive oil; vinegar; turkey bacon; radishes,False
+dish_1568305225,beef,0.2555118799209595,bell peppers; garlic; salt; cucumbers; mustard; olive oil; vinegar; turkey bacon; radishes,False
+dish_1568401302,carrot,0.4181983470916748,fried rice; salt; squash; carrot; avocado; olive oil; tuna salad,True
+dish_1568401302,fried_rice,0.33071401715278625,fried rice; salt; squash; carrot; avocado; olive oil; tuna salad,True

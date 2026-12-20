@@ -1,0 +1,37 @@
+{
+ "items": [
+  {
+   "x": 0.545,
+   "y": 0.817,
+   "label": "chocolate_cake",
+   "name": "шоколадний торт",
+   "mass": 41,
+   "kcal": 151,
+   "volume": 63,
+   "color": "#8e3e63"
+  },
+  {
+   "x": 0.665,
+   "y": 0.549,
+   "label": "pizza",
+   "name": "піца",
+   "mass": 104,
+   "kcal": 280,
+   "volume": 188,
+   "color": "#0ea5e9"
+  }
+ ],
+ "totals": {
+  "mass_g": 144,
+  "volume_ml": 251,
+  "kcal": 431,
+  "protein_g": 13,
+  "fat_g": 17,
+  "carbs_g": 55
+ },
+ "gt": {
+  "mass": 138.0,
+  "kcal": 452
+ },
+ "source": "Nutrition5k, dish_1560203424 (Google, CC BY 4.0)"
+}

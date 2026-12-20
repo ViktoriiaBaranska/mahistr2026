@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply text-gray-800 antialiased;
+    background-color: #FBF8F5;
+    background-image:
+      radial-gradient(1100px 600px at 0% -10%, rgba(142, 62, 99, .10), transparent 60%),
+      radial-gradient(900px 520px at 100% 5%, rgba(245, 158, 11, .09), transparent 60%),
+      radial-gradient(900px 700px at 50% 115%, rgba(13, 148, 136, .07), transparent 60%);
+    background-attachment: fixed;
+  }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", sans-serif;
+  }
+  h1 { @apply text-2xl md:text-3xl font-bold text-gray-900; }
+  h2 { @apply text-lg font-semibold text-gray-900; }
+}
+
+@layer components {
+  .card { @apply bg-white rounded-2xl shadow-[0_1px_2px_rgba(0,0,0,.04),0_8px_24px_-12px_rgba(90,28,69,.18)] ring-1 ring-black/5; }
+  .dots-light { background-image: radial-gradient(rgba(255, 255, 255, .10) 1px, transparent 1px); background-size: 22px 22px; }
+  .dots { background-image: radial-gradient(rgba(90, 28, 69, .09) 1px, transparent 1px); background-size: 18px 18px; }
+  .hero-dark {
+    background-color: #1a0712;
+    background-image:
+      radial-gradient(700px 420px at 85% 15%, rgba(245, 158, 11, .22), transparent 60%),
+      radial-gradient(800px 520px at 10% 90%, rgba(236, 72, 153, .22), transparent 60%),
+      radial-gradient(900px 600px at 50% -20%, rgba(142, 62, 99, .55), transparent 65%);
+  }
+  .text-gradient { @apply bg-gradient-to-r from-amber-300 via-pink-400 to-rose-400 bg-clip-text text-transparent; }
+  .spinner {
+    @apply inline-block w-6 h-6 rounded-full border-2 border-main-color border-t-transparent animate-spin;
+  }
+  .spinner-sm { @apply w-4 h-4 border-current; }
+  .link { @apply text-main-color font-medium hover:underline; }
+}
+
+/* ---------- animations (landing / analysis) ---------- */
+@keyframes fade-up { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@keyframes scan { 0% { top: -4%; opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } 100% { top: 100%; opacity: 0; } }
+@keyframes pop { 0% { opacity: 0; transform: translate(-50%, -40%) scale(.6); } 70% { transform: translate(-50%, -50%) scale(1.06); } 100% { opacity: 1; transform: translate(-50%, -50%) scale(1); } }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+@keyframes blob { 0%, 100% { border-radius: 42% 58% 60% 40% / 45% 45% 55% 55%; } 50% { border-radius: 58% 42% 38% 62% / 55% 60% 40% 45%; } }
+@keyframes shimmer { 100% { transform: translateX(100%); } }
+
+@layer utilities {
+  .animate-fade-up { animation: fade-up .6s cubic-bezier(.2,.7,.2,1) both; }
+  .animate-scan { animation: scan 1.8s ease-in-out both; }
+  .animate-pop { animation: pop .45s cubic-bezier(.2,.9,.3,1.3) both; }
+  .animate-float { animation: float 5s ease-in-out infinite; }
+  .animate-blob { animation: blob 12s ease-in-out infinite; }
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
+  .reveal.is-visible { opacity: 1; transform: none; }
+  .shimmer { position: relative; overflow: hidden; }
+  .shimmer::after { content: ""; position: absolute; inset: 0; transform: translateX(-100%);
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,.55), transparent); animation: shimmer 1.6s infinite; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up, .animate-scan, .animate-pop, .animate-float, .animate-blob, .shimmer::after { animation: none !important; }
+  .reveal { opacity: 1; transform: none; }
+}

@@ -1,0 +1,173 @@
+label,prompt,name_uk,kcal_100g,protein_g,fat_g,carbs_g,density_g_ml,group,source,thickness_cm
+apple_pie,apple pie,яблучний пиріг,265,2.4,12.5,37.0,0.65,baked,food101_approx,3.0
+baby_back_ribs,baby back ribs,свинячі реберця,290,24.0,20.0,3.0,1.00,meat,food101_approx,3.0
+baklava,baklava,баклава,430,6.7,29.0,37.5,0.75,dessert,food101_approx,3.5
+beef_carpaccio,beef carpaccio,карпачо з яловичини,160,22.0,7.0,1.0,0.90,meat,food101_approx,0.4
+beef_tartare,beef tartare,тартар з яловичини,190,20.0,12.0,1.5,1.00,meat,food101_approx,1.8
+beet_salad,beet salad,салат з буряка,90,2.0,5.0,10.0,0.55,salad,food101_approx,2.5
+beignets,beignets,беньє,390,6.0,22.0,42.0,0.35,fried,food101_approx,2.0
+bibimbap,bibimbap,бібімбап,130,6.0,4.0,18.0,0.80,rice,food101_approx,3.5
+bread_pudding,bread pudding,хлібний пудинг,190,5.5,7.0,27.0,0.85,dessert,food101_approx,3.5
+breakfast_burrito,breakfast burrito,буріто на сніданок,210,9.0,10.0,21.0,0.80,wrap,food101_approx,4.5
+bruschetta,bruschetta,брускета,200,5.0,8.0,26.0,0.50,bread,food101_approx,2.0
+caesar_salad,caesar salad,салат Цезар,150,7.0,11.0,6.0,0.35,salad,food101_approx,3.5
+cannoli,cannoli,каноллі,360,7.0,19.0,40.0,0.60,dessert,food101_approx,3.5
+caprese_salad,caprese salad,салат капрезе,180,10.0,14.0,4.0,0.80,salad,food101_approx,1.5
+carrot_cake,carrot cake,морквяний торт,410,4.5,23.0,48.0,0.65,cake,food101_approx,5.0
+ceviche,ceviche,севіче,90,14.0,1.5,5.0,0.85,fish,food101_approx,1.8
+cheese_plate,cheese plate,сирна тарілка,370,23.0,30.0,1.5,0.85,cheese,food101_approx,1.5
+cheesecake,cheesecake,чізкейк,320,5.5,22.5,25.5,1.05,cake,food101_approx,4.5
+chicken_curry,chicken curry,курка каррі,150,12.0,8.0,7.0,1.00,stew,food101_approx,2.5
+chicken_quesadilla,chicken quesadilla,кесадилья з куркою,270,15.0,13.0,23.0,0.70,wrap,food101_approx,1.5
+chicken_wings,chicken wings,курячі крильця,290,27.0,19.0,1.0,0.75,meat,food101_approx,2.5
+chocolate_cake,chocolate cake,шоколадний торт,370,5.0,17.0,50.0,0.65,cake,food101_approx,5.0
+chocolate_mousse,chocolate mousse,шоколадний мус,280,5.0,20.0,21.0,0.70,dessert,food101_approx,3.5
+churros,churros,чурос,400,5.0,22.0,45.0,0.45,fried,food101_approx,2.0
+clam_chowder,clam chowder,суп з молюсків,90,4.5,4.5,8.5,1.00,soup,food101_approx,3.5
+club_sandwich,club sandwich,клаб-сендвіч,240,14.0,12.0,19.0,0.55,sandwich,food101_approx,5.0
+crab_cakes,crab cakes,крабові котлети,200,13.0,11.0,12.0,0.85,fried,food101_approx,2.0
+creme_brulee,creme brulee,крем-брюле,300,4.5,25.0,15.0,1.05,dessert,food101_approx,2.5
+croque_madame,croque madame,крок-мадам,260,15.0,15.0,17.0,0.70,sandwich,food101_approx,4.0
+cup_cakes,cup cakes,капкейки,380,4.0,18.0,52.0,0.45,cake,food101_approx,5.0
+deviled_eggs,deviled eggs,фаршировані яйця,200,11.0,16.0,1.5,0.95,egg,food101_approx,2.5
+donuts,donuts,пончики,420,5.0,23.0,49.0,0.35,fried,food101_approx,3.0
+dumplings,dumplings,пельмені/дамплінги,220,9.0,8.0,28.0,0.90,dough,food101_approx,2.0
+edamame,edamame,едамаме,120,11.0,5.0,9.0,0.60,veg,food101_approx,2.0
+eggs_benedict,eggs benedict,яйця Бенедикт,230,12.0,16.0,10.0,0.80,egg,food101_approx,3.5
+escargots,escargots,ескарго,190,15.0,13.0,2.0,0.90,seafood,food101_approx,1.8
+falafel,falafel,фалафель,330,13.0,18.0,32.0,0.70,fried,food101_approx,3.0
+filet_mignon,filet mignon,філе-міньйон,270,26.0,18.0,0.0,1.05,meat,food101_approx,3.5
+fish_and_chips,fish and chips,риба з картоплею фрі,220,12.0,11.0,19.0,0.55,fried,food101_approx,2.0
+foie_gras,foie gras,фуа-гра,460,11.0,44.0,4.5,0.95,meat,food101_approx,1.8
+french_fries,french fries,картопля фрі,310,3.4,15.0,41.0,0.45,fried,food101_approx,2.5
+french_onion_soup,french onion soup,цибулевий суп,70,3.5,3.0,7.5,1.00,soup,food101_approx,3.5
+french_toast,french toast,французький тост,230,8.0,11.0,25.0,0.60,bread,food101_approx,1.5
+fried_calamari,fried calamari,смажені кальмари,220,15.0,10.0,16.0,0.55,fried,food101_approx,2.0
+fried_rice,fried rice,смажений рис,170,5.5,5.5,25.0,0.75,rice,food101_approx,2.2
+frozen_yogurt,frozen yogurt,заморожений йогурт,160,4.0,4.0,27.0,0.65,dessert,food101_approx,4.0
+garlic_bread,garlic bread,часниковий хліб,350,8.0,16.0,42.0,0.40,bread,food101_approx,2.0
+gnocchi,gnocchi,ньокі,160,4.0,3.0,30.0,0.85,dough,food101_approx,2.0
+greek_salad,greek salad,грецький салат,110,3.5,9.0,5.0,0.50,salad,food101_approx,3.0
+grilled_cheese_sandwich,grilled cheese sandwich,сендвіч з сиром на грилі,350,13.0,19.0,31.0,0.60,sandwich,food101_approx,4.0
+grilled_salmon,grilled salmon,лосось на грилі,210,25.0,12.0,0.0,1.05,fish,food101_approx,1.8
+guacamole,guacamole,гуакамоле,160,2.0,14.5,8.5,0.95,dip,food101_approx,2.0
+gyoza,gyoza,гьоза,220,9.0,9.0,26.0,0.85,dough,food101_approx,2.0
+hamburger,hamburger,гамбургер,250,13.0,11.0,24.0,0.55,sandwich,food101_approx,6.0
+hot_and_sour_soup,hot and sour soup,кисло-гострий суп,40,2.5,1.2,4.5,1.00,soup,food101_approx,3.5
+hot_dog,hot dog,хот-дог,270,10.0,15.0,23.0,0.60,sandwich,food101_approx,4.0
+huevos_rancheros,huevos rancheros,уевос ранчерос,150,7.0,9.0,11.0,0.85,egg,food101_approx,1.5
+hummus,hummus,хумус,170,8.0,9.6,14.0,1.05,dip,food101_approx,1.5
+ice_cream,ice cream,морозиво,210,3.5,11.0,24.0,0.55,dessert,food101_approx,4.0
+lasagna,lasagna,лазанья,160,9.0,7.5,14.0,0.95,pasta,food101_approx,4.0
+lobster_bisque,lobster bisque,біск з омара,110,5.0,7.0,6.0,1.00,soup,food101_approx,3.5
+lobster_roll_sandwich,lobster roll sandwich,роли з омаром,230,13.0,10.0,21.0,0.55,sandwich,food101_approx,4.0
+macaroni_and_cheese,macaroni and cheese,макарони з сиром,165,7.0,7.5,17.0,0.85,pasta,food101_approx,3.0
+macarons,macarons,макарони (тістечка),400,7.0,17.0,56.0,0.55,dessert,food101_approx,2.0
+miso_soup,miso soup,місо-суп,35,2.5,1.2,3.5,1.00,soup,food101_approx,3.5
+mussels,mussels,мідії,170,24.0,4.5,7.0,0.70,seafood,food101_approx,3.0
+nachos,nachos,начос,350,8.0,19.0,36.0,0.30,fried,food101_approx,2.0
+omelette,omelette,омлет,155,11.0,12.0,1.5,0.80,egg,food101_approx,1.2
+onion_rings,onion rings,цибулеві кільця,330,4.5,18.0,38.0,0.40,fried,food101_approx,2.0
+oysters,oysters,устриці,80,9.0,2.5,5.0,1.00,seafood,food101_approx,1.8
+pad_thai,pad thai,пад тай,180,8.0,7.0,22.0,0.75,noodles,food101_approx,2.5
+paella,paella,паелья,160,9.0,5.0,20.0,0.80,rice,food101_approx,2.2
+pancakes,pancakes,панкейки,230,6.0,10.0,29.0,0.55,bread,food101_approx,1.0
+panna_cotta,panna cotta,панакота,230,3.0,16.0,18.0,1.05,dessert,food101_approx,4.0
+peking_duck,peking duck,качка по-пекінськи,340,19.0,28.0,3.0,0.90,meat,food101_approx,1.8
+pho,pho,фо,60,4.5,1.5,7.0,1.00,soup,food101_approx,3.5
+pizza,pizza,піца,270,11.0,10.0,33.0,0.55,bread,food101_approx,1.0
+pork_chop,pork chop,свиняча відбивна,230,26.0,13.0,0.0,1.05,meat,food101_approx,1.8
+poutine,poutine,путін,230,6.5,12.0,24.0,0.65,fried,food101_approx,2.0
+prime_rib,prime rib,прайм-риб,330,21.0,27.0,0.0,1.05,meat,food101_approx,3.0
+pulled_pork_sandwich,pulled pork sandwich,сендвіч з тушкованою свининою,240,14.0,8.0,27.0,0.60,sandwich,food101_approx,4.0
+ramen,ramen,рамен,90,5.0,3.0,11.0,1.00,soup,food101_approx,3.5
+ravioli,ravioli,равіолі,190,8.0,7.0,24.0,0.85,pasta,food101_approx,2.5
+red_velvet_cake,red velvet cake,торт червоний оксамит,370,4.0,18.0,48.0,0.60,cake,food101_approx,5.0
+risotto,risotto,різото,140,4.0,4.5,20.0,0.90,rice,food101_approx,2.2
+samosa,samosa,самоса,310,5.0,17.0,34.0,0.65,fried,food101_approx,3.0
+sashimi,sashimi,сашимі,140,22.0,5.0,0.0,1.05,fish,food101_approx,1.2
+scallops,scallops,гребінці,110,20.0,1.0,5.0,1.00,seafood,food101_approx,1.8
+seaweed_salad,seaweed salad,салат з водоростей,70,1.0,3.0,11.0,0.65,salad,food101_approx,2.5
+shrimp_and_grits,shrimp and grits,креветки з крупою,150,10.0,7.0,12.0,0.95,stew,food101_approx,2.5
+spaghetti_bolognese,spaghetti bolognese,спагеті болоньєзе,150,8.0,5.0,18.0,0.80,pasta,food101_approx,2.5
+spaghetti_carbonara,spaghetti carbonara,спагеті карбонара,200,8.5,9.0,21.0,0.75,pasta,food101_approx,2.5
+spring_rolls,spring rolls,спрінг-роли,240,6.0,12.0,27.0,0.55,fried,food101_approx,2.5
+steak,steak,стейк,270,26.0,18.0,0.0,1.05,meat,food101_approx,1.8
+strawberry_shortcake,strawberry shortcake,полуничний бісквіт,280,4.0,12.0,38.0,0.50,cake,food101_approx,5.0
+sushi,sushi,суші,150,6.0,1.0,29.0,0.95,rice,food101_approx,2.5
+tacos,tacos,тако,220,10.0,11.0,20.0,0.55,wrap,food101_approx,3.0
+takoyaki,takoyaki,такоякі,180,7.0,8.0,20.0,0.70,dough,food101_approx,3.0
+tiramisu,tiramisu,тірамісу,290,5.0,18.0,27.0,0.75,dessert,food101_approx,3.5
+tuna_tartare,tuna tartare,тартар з тунця,150,22.0,6.0,2.0,1.00,fish,food101_approx,3.0
+waffles,waffles,вафлі,290,8.0,14.0,33.0,0.45,bread,food101_approx,1.5
+white_rice,boiled white rice,рис білий варений,130.0,2.7,0.3,28.0,0.8,grain,nutrition5k:white rice,2.0
+brown_rice,boiled brown rice,рис бурий,111.0,2.6,0.9,23.0,0.8,grain,nutrition5k:brown rice,2.0
+buckwheat,boiled buckwheat groats,гречка,110,4.2,1.1,21.3,0.75,grain,approx,2.0
+oatmeal,oatmeal porridge,вівсянка,68.0,2.4,1.4,12.0,0.95,grain,nutrition5k:oatmeal,2.5
+quinoa,cooked quinoa,кіноа,120.0,4.4,1.9,21.0,0.75,grain,nutrition5k:quinoa,2.0
+pasta,plain boiled pasta,макарони варені,131.6,5.1,1.1,24.8,0.65,grain,nutrition5k:pasta,2.0
+bread,slices of bread,хліб,265.4,13.5,4.2,42.3,0.3,bread,nutrition5k:bread,2.0
+mashed_potatoes,mashed potatoes,картопляне пюре,90.7,1.7,2.9,15.1,1.0,potato,nutrition5k:mashed potatoes,2.5
+boiled_potatoes,boiled potatoes,картопля варена,77.0,2.0,0.1,17.0,0.75,potato,nutrition5k:potatoes,2.2
+roasted_potatoes,roasted potato pieces,картопля запечена,141.0,2.1,6.8,18.0,0.65,potato,nutrition5k:roasted potatoes,2.2
+sweet_potato,sweet potato pieces,батат,76.0,1.0,0.0,18.0,0.7,potato,nutrition5k:sweet potato,2.2
+chicken_breast,grilled chicken breast,куряче філе,165.0,31.0,3.6,0.0,1.0,meat,nutrition5k:chicken,1.8
+beef,cooked beef pieces,яловичина,250.0,26.0,15.0,0.0,1.0,meat,nutrition5k:beef,1.8
+pork,cooked pork,свинина,238.0,26.0,14.0,0.0,1.0,meat,nutrition5k:pork,1.8
+cutlet,meat cutlet patty,котлета,220,15.0,15.0,7.0,0.95,meat,approx,1.8
+sausage,sausages,ковбаски / сосиски,344.6,19.3,27.3,4.2,0.95,meat,nutrition5k:sausage,2.5
+bacon,bacon strips,бекон,541.0,37.0,42.0,1.4,0.6,meat,nutrition5k:bacon,0.5
+fish,cooked white fish fillet,риба,90.0,18.4,13.0,0.0,1.0,fish,nutrition5k:fish,1.8
+salmon,salmon fillet,лосось,178.0,24.0,8.0,0.0,1.0,fish,nutrition5k:salmon,1.8
+scrambled_eggs,scrambled eggs,яєчня-бовтанка,148.0,10.0,11.0,1.6,0.6,egg,nutrition5k:scrambled eggs,1.5
+boiled_egg,boiled egg,яйце варене,155.5,12.5,10.5,1.2,1.03,egg,nutrition5k:eggs,3.0
+fried_egg,fried egg sunny side up,яєчня-глазунья,155.5,12.5,10.5,1.2,0.9,egg,nutrition5k:eggs,0.8
+cheese,pieces of cheese,сир твердий,402.0,25.0,33.0,1.3,1.05,dairy,nutrition5k:cheese,2.0
+cottage_cheese,cottage cheese,кисломолочний сир,98.0,11.0,4.3,3.4,0.95,dairy,nutrition5k:cottage cheese,2.5
+yogurt,yogurt in a bowl,йогурт,58.9,10.0,0.4,3.6,1.03,dairy,nutrition5k:yogurt,3.0
+tofu,tofu cubes,тофу,73.0,8.0,4.8,1.9,1.0,protein,nutrition5k:tofu,2.5
+beans,cooked beans,квасоля,127,8.7,0.5,22.8,0.85,legume,approx,2.0
+broccoli,broccoli florets,броколі,35.0,2.4,0.4,7.0,0.35,veg,nutrition5k:broccoli,3.5
+cauliflower,cauliflower florets,цвітна капуста,25.0,1.8,0.3,5.0,0.35,veg,nutrition5k:cauliflower,3.0
+carrot,carrot pieces,морква,41.0,0.9,0.2,10.0,0.6,veg,nutrition5k:carrot,1.5
+cucumber,sliced cucumber,огірок,10.0,1.0,0.0,2.0,0.65,veg,nutrition5k:cucumbers,1.0
+tomato,tomato slices,помідор,34.0,0.7,0.7,6.8,0.7,veg,nutrition5k:tomatoes,3.0
+cherry_tomatoes,cherry tomatoes,помідори чері,18.0,0.9,0.2,3.9,0.6,veg,nutrition5k:cherry tomatoes,2.5
+bell_pepper,bell pepper pieces,болгарський перець,40.0,2.0,0.2,9.0,0.45,veg,nutrition5k:bell peppers,2.0
+lettuce,lettuce leaves,листя салату,15.0,1.4,0.2,2.9,0.15,veg,nutrition5k:lettuce,1.5
+mixed_greens,mixed salad greens,зелений салат мікс,28.0,2.2,0.4,5.3,0.15,veg,nutrition5k:mixed greens,2.0
+spinach,spinach leaves,шпинат,23.0,2.9,0.4,3.6,0.2,veg,nutrition5k:spinach (raw),1.5
+cabbage,shredded cabbage,капуста,21.0,1.3,0.5,3.2,0.35,veg,nutrition5k:cabbage,2.0
+green_beans,green beans,стручкова квасоля,31.0,1.8,0.1,7.0,0.45,veg,nutrition5k:green beans,2.0
+corn,corn kernels,кукурудза,96.0,3.4,1.5,21.0,0.7,veg,nutrition5k:corn,2.0
+peas,green peas,зелений горошок,84.0,5.4,0.2,16.0,0.7,veg,nutrition5k:peas,1.5
+mushrooms,cooked mushrooms,гриби,22.0,3.1,0.3,3.3,0.55,veg,nutrition5k:mushroom,2.0
+zucchini,zucchini slices,кабачок,15.0,1.1,0.4,2.7,0.6,veg,nutrition5k:zucchini,1.5
+squash,roasted squash,гарбуз,20.5,0.9,0.3,3.4,0.65,veg,nutrition5k:squash,2.0
+brussels_sprouts,brussels sprouts,брюссельська капуста,43.0,3.4,0.3,9.0,0.5,veg,nutrition5k:brussels sprouts,2.5
+apple,an apple,яблуко,52.0,0.3,0.2,14.0,0.8,fruit,nutrition5k:apple,5.0
+banana,a banana,банан,89.0,1.1,0.3,23.0,0.9,fruit,nutrition5k:banana,3.0
+orange,an orange,апельсин,47.0,0.9,0.1,12.0,0.85,fruit,nutrition5k:orange,5.0
+grapes,grapes,виноград,69.0,0.7,0.2,18.0,0.65,fruit,nutrition5k:grapes,2.5
+strawberries,strawberries,полуниця,33.0,0.7,0.3,8.0,0.55,fruit,nutrition5k:strawberries,2.5
+berries,mixed berries,ягоди,57.0,0.7,0.3,14.0,0.6,fruit,nutrition5k:berries,1.8
+blueberries,blueberries,чорниця / лохина,57.2,0.7,0.3,14.4,0.6,fruit,nutrition5k:blueberries,1.5
+melon,melon cubes,диня,34.0,0.8,0.2,8.0,0.6,fruit,nutrition5k:cantaloupe,2.5
+pineapple,pineapple chunks,ананас,50.0,0.5,0.1,13.0,0.6,fruit,nutrition5k:pineapple,2.5
+watermelon,watermelon pieces,кавун,30.0,0.6,0.2,7.6,0.6,fruit,nutrition5k:watermelon,3.0
+almonds,almonds,мигдаль,578.1,22.4,49.5,22.7,0.6,nuts,nutrition5k:almonds,1.2
+nuts,mixed nuts,горіхи,607.0,20.0,54.0,21.0,0.55,nuts,nutrition5k:nuts,1.2
+avocado,avocado slices,авокадо,160.0,2.0,15.0,9.0,0.9,fruit,nutrition5k:avocado,2.5
+olives,olives,оливки,115.0,0.8,10.7,6.3,0.65,veg,nutrition5k:olives,1.5
+borscht,"borscht, red beet soup in a bowl",борщ,55,2.5,2.5,6.0,1.0,soup,approx,3.5
+varenyky,"varenyky, boiled dumplings",вареники,200,5.5,4.5,34.0,0.9,dough,approx,2.0
+holubtsi,"holubtsi, cabbage rolls",голубці,120,7.0,5.5,11.0,0.95,stew,approx,3.5
+syrnyky,"syrnyky, cottage cheese pancakes",сирники,220,14.0,9.0,21.0,0.85,dairy,approx,1.8
+deruny,"deruny, potato pancakes",деруни,190,4.0,10.0,22.0,0.8,potato,approx,1.2
+olivier_salad,olivier salad with mayonnaise,олів'є,190,5.0,16.0,7.0,0.85,salad,approx,3.0
+vinegret,vinegret beet salad,вінегрет,90,1.6,5.0,9.5,0.8,salad,approx,2.5
+blini,"thin pancakes, blini",млинці,230,6.0,9.0,31.0,0.55,bread,approx,0.8
+plov,"plov, rice pilaf with meat",плов,180,7.0,8.0,21.0,0.8,rice,approx,2.5
+chicken_soup,chicken noodle soup in a bowl,курячий суп,45,3.0,1.5,4.5,1.0,soup,approx,3.5
+salad_fresh,fresh vegetable salad with tomato and cucumber,овочевий салат,60,1.0,4.5,4.0,0.45,salad,approx,3.0
+porridge,milk porridge in a bowl,каша молочна,100,3.5,3.0,15.0,0.95,grain,approx,2.5

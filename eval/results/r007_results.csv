@@ -1,0 +1,6 @@
+,top1,top1,top1,top5,top5,top5
+subset,all,food101,foodseg103,all,food101,foodseg103
+model,,,,,,
+"B zero-shot, 172 класи",0.763,0.915,0.378,0.911,0.99,0.71
+"B zero-shot, лише класи датасету",0.784,0.922,0.433,0.922,0.991,0.747
+C1 linear probe,0.874,0.929,0.734,0.982,0.991,0.958

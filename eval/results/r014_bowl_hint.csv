@@ -1,0 +1,483 @@
+ds,key,variant,truth,pred,soup,kind,method
+FPB,fpb_achichuk_small_0,без підказки,71.0,154.18,False,plate,plate_assumed
+FPB,fpb_achichuk_small_0,суп -> миска,71.0,154.18,False,plate,plate_assumed
+FPB,fpb_achichuk_average_0,без підказки,138.0,95.64,False,plate,plate_assumed
+FPB,fpb_achichuk_average_0,суп -> миска,138.0,95.64,False,plate,plate_assumed
+FPB,fpb_achichuk_big_0,без підказки,225.9,18.48,False,plate,plate_assumed
+FPB,fpb_achichuk_big_0,суп -> миска,225.9,18.48,False,plate,plate_assumed
+FPB,fpb_beef_average_0,без підказки,92.0,398.67,False,plate,plate_assumed
+FPB,fpb_beef_average_0,суп -> миска,92.0,398.67,False,plate,plate_assumed
+FPB,fpb_beef_small_0,без підказки,46.0,143.33,False,plate,plate_assumed
+FPB,fpb_beef_small_0,суп -> миска,46.0,143.33,False,plate,plate_assumed
+FPB,fpb_beet_salad_big_0,без підказки,310.0,229.4,False,plate,plate_assumed
+FPB,fpb_beet_salad_big_0,суп -> миска,310.0,229.4,False,plate,plate_assumed
+FPB,fpb_beet_salad_average_0,без підказки,207.0,220.4,False,plate,plate_assumed
+FPB,fpb_beet_salad_average_0,суп -> миска,207.0,220.4,False,plate,plate_assumed
+FPB,fpb_beet_salad_small_0,без підказки,103.3,196.3,False,plate,plate_assumed
+FPB,fpb_beet_salad_small_0,суп -> миска,103.3,196.3,False,plate,plate_assumed
+FPB,fpb_bliny_big_0,без підказки,337.0,291.7,False,plate,plate_assumed
+FPB,fpb_bliny_big_0,суп -> миска,337.0,291.7,False,plate,plate_assumed
+FPB,fpb_bliny_small_0,без підказки,115.0,99.69,False,plate,plate_assumed
+FPB,fpb_bliny_small_0,суп -> миска,115.0,99.69,False,plate,plate_assumed
+FPB,fpb_bliny_average_0,без підказки,194.7,135.23,False,plate,plate_assumed
+FPB,fpb_bliny_average_0,суп -> миска,194.7,135.23,False,plate,plate_assumed
+FPB,fpb_borsh_average_0,без підказки,329.0,599.02,True,plate,plate_assumed
+FPB,fpb_borsh_average_0,суп -> миска,329.0,371.86,True,bowl,plate_assumed
+FPB,fpb_borsh_big_0,без підказки,489.0,481.14,True,plate,plate_assumed
+FPB,fpb_borsh_big_0,суп -> миска,489.0,280.93,True,bowl,plate_assumed
+FPB,fpb_borsh_small_0,без підказки,125.6,312.52,True,plate,plate_assumed
+FPB,fpb_borsh_small_0,суп -> миска,125.6,303.21,True,bowl,plate_assumed
+FPB,fpb_bread_average_0,без підказки,45.0,176.79,False,plate,plate_assumed
+FPB,fpb_bread_average_0,суп -> миска,45.0,176.79,False,plate,plate_assumed
+FPB,fpb_bread_big_0,без підказки,114.5,121.76,False,plate,plate_assumed
+FPB,fpb_bread_big_0,суп -> миска,114.5,121.76,False,plate,plate_assumed
+FPB,fpb_bread_small_0,без підказки,23.0,51.0,False,plate,plate_assumed
+FPB,fpb_bread_small_0,суп -> миска,23.0,51.0,False,plate,plate_assumed
+FPB,fpb_broccoli_big_0,без підказки,208.0,33.01,False,plate,plate_assumed
+FPB,fpb_broccoli_big_0,суп -> миска,208.0,33.01,False,plate,plate_assumed
+FPB,fpb_broccoli_small_0,без підказки,78.0,63.95,False,plate,plate_assumed
+FPB,fpb_broccoli_small_0,суп -> миска,78.0,63.95,False,plate,plate_assumed
+FPB,fpb_broccoli_average_0,без підказки,137.0,86.9,False,plate,plate_assumed
+FPB,fpb_broccoli_average_0,суп -> миска,137.0,86.9,False,plate,plate_assumed
+FPB,fpb_buckwheat_big_0,без підказки,300.8,151.45,False,plate,plate_assumed
+FPB,fpb_buckwheat_big_0,суп -> миска,300.8,151.45,False,plate,plate_assumed
+FPB,fpb_buckwheat_small_0,без підказки,74.7,104.09,False,plate,plate_assumed
+FPB,fpb_buckwheat_small_0,суп -> миска,74.7,104.09,False,plate,plate_assumed
+FPB,fpb_buckwheat_average_0,без підказки,152.13,161.16,False,plate,plate_assumed
+FPB,fpb_buckwheat_average_0,суп -> миска,152.13,161.16,False,plate,plate_assumed
+FPB,fpb_burger_average_0,без підказки,333.8,417.63,False,plate,plate_assumed
+FPB,fpb_burger_average_0,суп -> миска,333.8,417.63,False,plate,plate_assumed
+FPB,fpb_burger_small_0,без підказки,166.4,73.17,False,plate,plate_assumed
+FPB,fpb_burger_small_0,суп -> миска,166.4,73.17,False,plate,plate_assumed
+FPB,fpb_burger_big_0,без підказки,467.7,208.67,False,bowl,plate_assumed
+FPB,fpb_burger_big_0,суп -> миска,467.7,208.67,False,bowl,plate_assumed
+FPB,fpb_caesar_salad_small_0,без підказки,108.0,53.84,False,plate,plate_assumed
+FPB,fpb_caesar_salad_small_0,суп -> миска,108.0,53.84,False,plate,plate_assumed
+FPB,fpb_caesar_salad_average_0,без підказки,206.0,220.0,False,plate,plate_assumed
+FPB,fpb_caesar_salad_average_0,суп -> миска,206.0,220.0,False,plate,plate_assumed
+FPB,fpb_caesar_salad_big_0,без підказки,309.0,28.2,False,plate,plate_assumed
+FPB,fpb_caesar_salad_big_0,суп -> миска,309.0,28.2,False,plate,plate_assumed
+FPB,fpb_cheesecake_small_0,без підказки,96.0,209.7,False,plate,plate_assumed
+FPB,fpb_cheesecake_small_0,суп -> миска,96.0,209.7,False,plate,plate_assumed
+FPB,fpb_cheesecake_average_0,без підказки,128.0,189.4,False,plate,plate_assumed
+FPB,fpb_cheesecake_average_0,суп -> миска,128.0,189.4,False,plate,plate_assumed
+FPB,fpb_cheesecake_average_1,без підказки,128.0,300.44,False,plate,plate_assumed
+FPB,fpb_cheesecake_average_1,суп -> миска,128.0,300.44,False,plate,plate_assumed
+FPB,fpb_chicken_small_0,без підказки,25.0,87.64,False,plate,plate_assumed
+FPB,fpb_chicken_small_0,суп -> миска,25.0,87.64,False,plate,plate_assumed
+FPB,fpb_chicken_average_0,без підказки,50.5,212.83,False,plate,plate_assumed
+FPB,fpb_chicken_average_0,суп -> миска,50.5,212.83,False,plate,plate_assumed
+FPB,fpb_chicken_average_1,без підказки,50.5,142.73,False,plate,plate_assumed
+FPB,fpb_chicken_average_1,суп -> миска,50.5,142.73,False,plate,plate_assumed
+FPB,fpb_cottage_cheese_average_0,без підказки,300.5,151.84,False,bowl,plate_assumed
+FPB,fpb_cottage_cheese_average_0,суп -> миска,300.5,151.84,False,bowl,plate_assumed
+FPB,fpb_cottage_cheese_big_0,без підказки,391.6,133.4,False,bowl,plate_assumed
+FPB,fpb_cottage_cheese_big_0,суп -> миска,391.6,133.4,False,bowl,plate_assumed
+FPB,fpb_cottage_cheese_small_0,без підказки,149.8,250.71,False,plate,plate_assumed
+FPB,fpb_cottage_cheese_small_0,суп -> миска,149.8,250.71,False,plate,plate_assumed
+FPB,fpb_cupcake_big_0,без підказки,130.0,223.69,False,plate,plate_assumed
+FPB,fpb_cupcake_big_0,суп -> миска,130.0,223.69,False,plate,plate_assumed
+FPB,fpb_cupcake_average_0,без підказки,93.0,27.5,False,plate,plate_assumed
+FPB,fpb_cupcake_average_0,суп -> миска,93.0,27.5,False,plate,plate_assumed
+FPB,fpb_cupcake_small_0,без підказки,63.0,116.23,False,plate,plate_assumed
+FPB,fpb_cupcake_small_0,суп -> миска,63.0,116.23,False,plate,plate_assumed
+FPB,fpb_egg_na_0,без підказки,44.0,212.38,False,plate,plate_assumed
+FPB,fpb_egg_na_0,суп -> миска,44.0,212.38,False,plate,plate_assumed
+FPB,fpb_fettucini_big_0,без підказки,345.0,336.13,False,plate,plate_assumed
+FPB,fpb_fettucini_big_0,суп -> миска,345.0,336.13,False,plate,plate_assumed
+FPB,fpb_fettucini_small_0,без підказки,104.7,114.63,False,bowl,plate_assumed
+FPB,fpb_fettucini_small_0,суп -> миска,104.7,114.63,False,bowl,plate_assumed
+FPB,fpb_fettucini_average_0,без підказки,230.0,201.57,False,plate,plate_assumed
+FPB,fpb_fettucini_average_0,суп -> миска,230.0,201.57,False,plate,plate_assumed
+FPB,fpb_french_fries_average_0,без підказки,45.0,40.86,False,plate,plate_assumed
+FPB,fpb_french_fries_average_0,суп -> миска,45.0,40.86,False,plate,plate_assumed
+FPB,fpb_french_fries_average_1,без підказки,45.0,26.92,False,bowl,plate_assumed
+FPB,fpb_french_fries_average_1,суп -> миска,45.0,26.92,False,bowl,plate_assumed
+FPB,fpb_french_fries_big_0,без підказки,89.0,145.0,False,plate,plate_assumed
+FPB,fpb_french_fries_big_0,суп -> миска,89.0,145.0,False,plate,plate_assumed
+FPB,fpb_fresh_salad_small_0,без підказки,110.3,36.43,False,bowl,plate_assumed
+FPB,fpb_fresh_salad_small_0,суп -> миска,110.3,36.43,False,bowl,plate_assumed
+FPB,fpb_fresh_salad_big_0,без підказки,283.6,90.37,False,plate,plate_assumed
+FPB,fpb_fresh_salad_big_0,суп -> миска,283.6,90.37,False,plate,plate_assumed
+FPB,fpb_fresh_salad_average_0,без підказки,192.7,47.6,False,bowl,plate_assumed
+FPB,fpb_fresh_salad_average_0,суп -> миска,192.7,47.6,False,bowl,plate_assumed
+FPB,fpb_golubcy_big_0,без підказки,197.4,37.34,False,,distance_prior
+FPB,fpb_golubcy_big_0,суп -> миска,197.4,37.34,False,,distance_prior
+FPB,fpb_golubcy_average_0,без підказки,158.1,32.15,False,,distance_prior
+FPB,fpb_golubcy_average_0,суп -> миска,158.1,32.15,False,,distance_prior
+FPB,fpb_golubcy_small_0,без підказки,166.0,435.24,False,plate,plate_assumed
+FPB,fpb_golubcy_small_0,суп -> миска,166.0,435.24,False,plate,plate_assumed
+FPB,fpb_greek_salad_average_0,без підказки,259.3,224.93,False,plate,plate_assumed
+FPB,fpb_greek_salad_average_0,суп -> миска,259.3,224.93,False,plate,plate_assumed
+FPB,fpb_greek_salad_small_0,без підказки,129.5,174.02,False,plate,plate_assumed
+FPB,fpb_greek_salad_small_0,суп -> миска,129.5,174.02,False,plate,plate_assumed
+FPB,fpb_greek_salad_big_0,без підказки,387.1,543.65,False,plate,plate_assumed
+FPB,fpb_greek_salad_big_0,суп -> миска,387.1,543.65,False,plate,plate_assumed
+FPB,fpb_icecream_big_0,без підказки,375.0,332.21,False,plate,plate_assumed
+FPB,fpb_icecream_big_0,суп -> миска,375.0,332.21,False,plate,plate_assumed
+FPB,fpb_icecream_small_0,без підказки,125.0,35.15,False,plate,plate_assumed
+FPB,fpb_icecream_small_0,суп -> миска,125.0,35.15,False,plate,plate_assumed
+FPB,fpb_icecream_average_0,без підказки,250.0,116.92,False,bowl,plate_assumed
+FPB,fpb_icecream_average_0,суп -> миска,250.0,116.92,False,bowl,plate_assumed
+FPB,fpb_lulya_kebab_average_0,без підказки,268.0,307.33,False,plate,plate_assumed
+FPB,fpb_lulya_kebab_average_0,суп -> миска,268.0,307.33,False,plate,plate_assumed
+FPB,fpb_lulya_kebab_small_0,без підказки,200.0,241.64,False,plate,plate_assumed
+FPB,fpb_lulya_kebab_small_0,суп -> миска,200.0,241.64,False,plate,plate_assumed
+FPB,fpb_lulya_kebab_big_0,без підказки,351.0,315.43,False,plate,plate_assumed
+FPB,fpb_lulya_kebab_big_0,суп -> миска,351.0,315.43,False,plate,plate_assumed
+FPB,fpb_mashed_potato_small_0,без підказки,60.3,40.42,False,plate,plate_assumed
+FPB,fpb_mashed_potato_small_0,суп -> миска,60.3,40.42,False,plate,plate_assumed
+FPB,fpb_mashed_potato_na_0,без підказки,181.0,232.68,False,plate,plate_assumed
+FPB,fpb_mashed_potato_na_0,суп -> миска,181.0,232.68,False,plate,plate_assumed
+FPB,fpb_mashed_potato_big_0,без підказки,181.0,117.53,False,plate,plate_assumed
+FPB,fpb_mashed_potato_big_0,суп -> миска,181.0,117.53,False,plate,plate_assumed
+FPB,fpb_meatball_average_0,без підказки,86.0,53.45,False,plate,plate_assumed
+FPB,fpb_meatball_average_0,суп -> миска,86.0,53.45,False,plate,plate_assumed
+FPB,fpb_meatball_small_0,без підказки,77.9,71.64,False,plate,plate_assumed
+FPB,fpb_meatball_small_0,суп -> миска,77.9,71.64,False,plate,plate_assumed
+FPB,fpb_meatball_big_0,без підказки,227.2,25.69,False,plate,plate_assumed
+FPB,fpb_meatball_big_0,суп -> миска,227.2,25.69,False,plate,plate_assumed
+FPB,fpb_olivie_salad_average_0,без підказки,135.0,260.81,False,plate,plate_assumed
+FPB,fpb_olivie_salad_average_0,суп -> миска,135.0,260.81,False,plate,plate_assumed
+FPB,fpb_olivie_salad_big_0,без підказки,201.0,283.15,False,plate,plate_assumed
+FPB,fpb_olivie_salad_big_0,суп -> миска,201.0,283.15,False,plate,plate_assumed
+FPB,fpb_olivie_salad_small_0,без підказки,76.0,146.65,False,plate,plate_assumed
+FPB,fpb_olivie_salad_small_0,суп -> миска,76.0,146.65,False,plate,plate_assumed
+FPB,fpb_pahlava_small_0,без підказки,100.0,14.67,False,,distance_prior
+FPB,fpb_pahlava_small_0,суп -> миска,100.0,14.67,False,,distance_prior
+FPB,fpb_pahlava_average_0,без підказки,100.0,751.47,False,plate,plate_assumed
+FPB,fpb_pahlava_average_0,суп -> миска,100.0,751.47,False,plate,plate_assumed
+FPB,fpb_pizza_small_0,без підказки,59.0,22.45,False,plate,plate_assumed
+FPB,fpb_pizza_small_0,суп -> миска,59.0,22.45,False,plate,plate_assumed
+FPB,fpb_pizza_average_0,без підказки,123.0,54.03,False,plate,plate_assumed
+FPB,fpb_pizza_average_0,суп -> миска,123.0,54.03,False,plate,plate_assumed
+FPB,fpb_pizza_big_0,без підказки,214.0,1185.72,False,plate,plate_assumed
+FPB,fpb_pizza_big_0,суп -> миска,214.0,1185.72,False,plate,plate_assumed
+FPB,fpb_plov_big_0,без підказки,669.4,270.53,False,plate,plate_assumed
+FPB,fpb_plov_big_0,суп -> миска,669.4,270.53,False,plate,plate_assumed
+FPB,fpb_plov_small_0,без підказки,223.6,95.38,False,plate,plate_assumed
+FPB,fpb_plov_small_0,суп -> миска,223.6,95.38,False,plate,plate_assumed
+FPB,fpb_plov_average_0,без підказки,446.9,203.54,False,plate,plate_assumed
+FPB,fpb_plov_average_0,суп -> миска,446.9,203.54,False,plate,plate_assumed
+FPB,fpb_quesadilla_big_0,без підказки,277.0,17.58,False,plate,plate_assumed
+FPB,fpb_quesadilla_big_0,суп -> миска,277.0,17.58,False,plate,plate_assumed
+FPB,fpb_quesadilla_small_0,без підказки,119.0,622.72,False,plate,plate_assumed
+FPB,fpb_quesadilla_small_0,суп -> миска,119.0,622.72,False,plate,plate_assumed
+FPB,fpb_quesadilla_average_0,без підказки,192.0,41.76,False,plate,plate_assumed
+FPB,fpb_quesadilla_average_0,суп -> миска,192.0,41.76,False,plate,plate_assumed
+FPB,fpb_ramen_small_0,без підказки,308.0,146.41,True,bowl,plate_assumed
+FPB,fpb_ramen_small_0,суп -> миска,308.0,146.41,True,bowl,plate_assumed
+FPB,fpb_ramen_big_0,без підказки,568.0,487.69,True,plate,plate_assumed
+FPB,fpb_ramen_big_0,суп -> миска,568.0,327.52,True,bowl,plate_assumed
+FPB,fpb_ramen_average_0,без підказки,500.3,650.37,True,plate,plate_assumed
+FPB,fpb_ramen_average_0,суп -> миска,500.3,235.94,True,bowl,plate_assumed
+FPB,fpb_rice_big_0,без підказки,143.0,584.83,False,plate,plate_assumed
+FPB,fpb_rice_big_0,суп -> миска,143.0,584.83,False,plate,plate_assumed
+FPB,fpb_rice_small_0,без підказки,46.6,36.74,False,plate,plate_assumed
+FPB,fpb_rice_small_0,суп -> миска,46.6,36.74,False,plate,plate_assumed
+FPB,fpb_rice_average_0,без підказки,95.3,158.61,False,plate,plate_assumed
+FPB,fpb_rice_average_0,суп -> миска,95.3,158.61,False,plate,plate_assumed
+FPB,fpb_rice_porridge_small_0,без підказки,76.0,108.81,False,plate,plate_assumed
+FPB,fpb_rice_porridge_small_0,суп -> миска,76.0,108.81,False,plate,plate_assumed
+FPB,fpb_rice_porridge_average_0,без підказки,154.0,236.59,False,plate,plate_assumed
+FPB,fpb_rice_porridge_average_0,суп -> миска,154.0,236.59,False,plate,plate_assumed
+FPB,fpb_rice_porridge_big_0,без підказки,232.0,157.52,False,bowl,plate_assumed
+FPB,fpb_rice_porridge_big_0,суп -> миска,232.0,157.52,False,bowl,plate_assumed
+FPB,fpb_samsa_big_0,без підказки,277.9,78.26,False,,distance_prior
+FPB,fpb_samsa_big_0,суп -> миска,277.9,78.26,False,,distance_prior
+FPB,fpb_samsa_small_0,без підказки,109.6,254.11,False,plate,plate_assumed
+FPB,fpb_samsa_small_0,суп -> миска,109.6,254.11,False,plate,plate_assumed
+FPB,fpb_samsa_average_0,без підказки,183.6,27.53,False,,distance_prior
+FPB,fpb_samsa_average_0,суп -> миска,183.6,27.53,False,,distance_prior
+FPB,fpb_sausage_small_0,без підказки,84.7,81.3,False,plate,plate_assumed
+FPB,fpb_sausage_small_0,суп -> миска,84.7,81.3,False,plate,plate_assumed
+FPB,fpb_sausage_average_0,без підказки,70.0,142.3,False,plate,plate_assumed
+FPB,fpb_sausage_average_0,суп -> миска,70.0,142.3,False,plate,plate_assumed
+FPB,fpb_sausage_big_0,без підказки,259.6,353.45,False,plate,plate_assumed
+FPB,fpb_sausage_big_0,суп -> миска,259.6,353.45,False,plate,plate_assumed
+FPB,fpb_syrniki_small_0,без підказки,98.0,333.54,False,plate,plate_assumed
+FPB,fpb_syrniki_small_0,суп -> миска,98.0,333.54,False,plate,plate_assumed
+FPB,fpb_syrniki_average_0,без підказки,233.0,701.27,False,plate,plate_assumed
+FPB,fpb_syrniki_average_0,суп -> миска,233.0,701.27,False,plate,plate_assumed
+FPB,fpb_syrniki_big_0,без підказки,367.8,28.64,False,,distance_prior
+FPB,fpb_syrniki_big_0,суп -> миска,367.8,28.64,False,,distance_prior
+FPB,fpb_tiramisu_big_0,без підказки,238.0,38.33,False,plate,plate_assumed
+FPB,fpb_tiramisu_big_0,суп -> миска,238.0,38.33,False,plate,plate_assumed
+FPB,fpb_tiramisu_average_0,без підказки,113.0,740.1,False,plate,plate_assumed
+FPB,fpb_tiramisu_average_0,суп -> миска,113.0,740.1,False,plate,plate_assumed
+FPB,fpb_tiramisu_small_0,без підказки,121.4,117.81,False,plate,plate_assumed
+FPB,fpb_tiramisu_small_0,суп -> миска,121.4,117.81,False,plate,plate_assumed
+FPB,fpb_vinegret_small_0,без підказки,103.7,66.38,False,plate,plate_assumed
+FPB,fpb_vinegret_small_0,суп -> миска,103.7,66.38,False,plate,plate_assumed
+FPB,fpb_vinegret_big_0,без підказки,298.0,36.54,False,bowl,plate_assumed
+FPB,fpb_vinegret_big_0,суп -> миска,298.0,36.54,False,bowl,plate_assumed
+FPB,fpb_vinegret_average_0,без підказки,208.0,58.99,False,plate,plate_assumed
+FPB,fpb_vinegret_average_0,суп -> миска,208.0,58.99,False,plate,plate_assumed
+N5K,dish_1557936555,без підказки,96.0,572.08,False,bowl,plate_prior
+N5K,dish_1557936555,суп -> миска,96.0,572.08,False,bowl,plate_prior
+N5K,dish_1557937157,без підказки,271.0,899.16,False,plate,plate_prior
+N5K,dish_1557937157,суп -> миска,271.0,899.16,False,plate,plate_prior
+N5K,dish_1558030289,без підказки,107.0,97.21,False,plate,plate_prior
+N5K,dish_1558030289,суп -> миска,107.0,97.21,False,plate,plate_prior
+N5K,dish_1558110297,без підказки,51.0,63.08,False,bowl,plate_prior
+N5K,dish_1558110297,суп -> миска,51.0,63.08,False,bowl,plate_prior
+N5K,dish_1558376734,без підказки,60.0,215.16,False,bowl,plate_prior
+N5K,dish_1558376734,суп -> миска,60.0,215.16,False,bowl,plate_prior
+N5K,dish_1558639876,без підказки,215.0,223.39,False,plate,plate_prior
+N5K,dish_1558639876,суп -> миска,215.0,223.39,False,plate,plate_prior
+N5K,dish_1558720133,без підказки,57.0,101.73,False,plate,plate_prior
+N5K,dish_1558720133,суп -> миска,57.0,101.73,False,plate,plate_prior
+N5K,dish_1558720236,без підказки,407.0,674.18,False,bowl,plate_prior
+N5K,dish_1558720236,суп -> миска,407.0,674.18,False,bowl,plate_prior
+N5K,dish_1559233570,без підказки,51.0,106.65,False,bowl,plate_prior
+N5K,dish_1559233570,суп -> миска,51.0,106.65,False,bowl,plate_prior
+N5K,dish_1559233756,без підказки,222.0,280.82,False,plate,plate_prior
+N5K,dish_1559233756,суп -> миска,222.0,280.82,False,plate,plate_prior
+N5K,dish_1559239256,без підказки,128.0,320.68,False,bowl,plate_prior
+N5K,dish_1559239256,суп -> миска,128.0,320.68,False,bowl,plate_prior
+N5K,dish_1559578599,без підказки,193.0,307.45,False,plate,plate_prior
+N5K,dish_1559578599,суп -> миска,193.0,307.45,False,plate,plate_prior
+N5K,dish_1559841979,без підказки,85.0,118.81,False,plate,plate_prior
+N5K,dish_1559841979,суп -> миска,85.0,118.81,False,plate,plate_prior
+N5K,dish_1559844272,без підказки,80.0,109.29,False,plate,plate_prior
+N5K,dish_1559844272,суп -> миска,80.0,109.29,False,plate,plate_prior
+N5K,dish_1559849053,без підказки,125.0,166.16,False,bowl,plate_prior
+N5K,dish_1559849053,суп -> миска,125.0,166.16,False,bowl,plate_prior
+N5K,dish_1559850338,без підказки,130.0,156.44,False,plate,plate_prior
+N5K,dish_1559850338,суп -> миска,130.0,156.44,False,plate,plate_prior
+N5K,dish_1559934477,без підказки,57.0,81.76,False,plate,plate_prior
+N5K,dish_1559934477,суп -> миска,57.0,81.76,False,plate,plate_prior
+N5K,dish_1560203424,без підказки,138.0,160.68,False,plate,plate_prior
+N5K,dish_1560203424,суп -> миска,138.0,160.68,False,plate,plate_prior
+N5K,dish_1560367904,без підказки,69.0,167.49,False,plate,plate_prior
+N5K,dish_1560367904,суп -> миска,69.0,167.49,False,plate,plate_prior
+N5K,dish_1560367926,без підказки,194.0,395.49,False,plate,plate_prior
+N5K,dish_1560367926,суп -> миска,194.0,395.49,False,plate,plate_prior
+N5K,dish_1560445004,без підказки,290.0,264.94,False,plate,plate_prior
+N5K,dish_1560445004,суп -> миска,290.0,264.94,False,plate,plate_prior
+N5K,dish_1560526472,без підказки,114.0,240.47,False,plate,plate_prior
+N5K,dish_1560526472,суп -> миска,114.0,240.47,False,plate,plate_prior
+N5K,dish_1560526490,без підказки,170.0,150.95,False,plate,plate_prior
+N5K,dish_1560526490,суп -> миска,170.0,150.95,False,plate,plate_prior
+N5K,dish_1560801797,без підказки,96.0,135.48,False,plate,plate_prior
+N5K,dish_1560801797,суп -> миска,96.0,135.48,False,plate,plate_prior
+N5K,dish_1560801829,без підказки,178.0,423.41,False,plate,plate_prior
+N5K,dish_1560801829,суп -> миска,178.0,423.41,False,plate,plate_prior
+N5K,dish_1560975517,без підказки,99.0,236.19,False,plate,plate_prior
+N5K,dish_1560975517,суп -> миска,99.0,236.19,False,plate,plate_prior
+N5K,dish_1560975628,без підказки,296.0,369.88,False,plate,plate_prior
+N5K,dish_1560975628,суп -> миска,296.0,369.88,False,plate,plate_prior
+N5K,dish_1561405356,без підказки,176.0,222.8,False,plate,plate_prior
+N5K,dish_1561405356,суп -> миска,176.0,222.8,False,plate,plate_prior
+N5K,dish_1561574394,без підказки,82.0,137.31,False,plate,plate_prior
+N5K,dish_1561574394,суп -> миска,82.0,137.31,False,plate,plate_prior
+N5K,dish_1561574456,без підказки,217.0,674.74,False,plate,plate_prior
+N5K,dish_1561574456,суп -> миска,217.0,674.74,False,plate,plate_prior
+N5K,dish_1562009810,без підказки,108.0,208.24,False,plate,plate_prior
+N5K,dish_1562009810,суп -> миска,108.0,208.24,False,plate,plate_prior
+N5K,dish_1562691000,без підказки,349.0,780.63,False,plate,plate_prior
+N5K,dish_1562691000,суп -> миска,349.0,780.63,False,plate,plate_prior
+N5K,dish_1562774180,без підказки,181.0,112.73,False,plate,plate_prior
+N5K,dish_1562774180,суп -> миска,181.0,112.73,False,plate,plate_prior
+N5K,dish_1563208439,без підказки,96.0,93.25,False,bowl,plate_prior
+N5K,dish_1563208439,суп -> миска,96.0,93.25,False,bowl,plate_prior
+N5K,dish_1563221054,без підказки,170.0,749.55,False,bowl,plate_prior
+N5K,dish_1563221054,суп -> миска,170.0,749.55,False,bowl,plate_prior
+N5K,dish_1563305513,без підказки,228.0,2527.52,False,bowl,plate_prior
+N5K,dish_1563305513,суп -> миска,228.0,2527.52,False,bowl,plate_prior
+N5K,dish_1563389600,без підказки,264.0,3442.05,False,bowl,plate_prior
+N5K,dish_1563389600,суп -> миска,264.0,3442.05,False,bowl,plate_prior
+N5K,dish_1563565354,без підказки,193.0,251.7,False,bowl,plate_prior
+N5K,dish_1563565354,суп -> миска,193.0,251.7,False,bowl,plate_prior
+N5K,dish_1563565415,без підказки,284.0,181.64,False,bowl,plate_prior
+N5K,dish_1563565415,суп -> миска,284.0,181.64,False,bowl,plate_prior
+N5K,dish_1563565454,без підказки,322.0,308.87,False,bowl,plate_prior
+N5K,dish_1563565454,суп -> миска,322.0,308.87,False,bowl,plate_prior
+N5K,dish_1563996485,без підказки,201.0,960.88,False,plate,plate_prior
+N5K,dish_1563996485,суп -> миска,201.0,960.88,False,plate,plate_prior
+N5K,dish_1564588889,без підказки,346.0,129.97,False,plate,plate_prior
+N5K,dish_1564588889,суп -> миска,346.0,129.97,False,plate,plate_prior
+N5K,dish_1564588919,без підказки,452.0,160.64,False,plate,plate_prior
+N5K,dish_1564588919,суп -> миска,452.0,160.64,False,plate,plate_prior
+N5K,dish_1564773826,без підказки,56.0,86.72,False,plate,plate_prior
+N5K,dish_1564773826,суп -> миска,56.0,86.72,False,plate,plate_prior
+N5K,dish_1565020926,без підказки,489.0,231.83,False,plate,plate_prior
+N5K,dish_1565020926,суп -> миска,489.0,231.83,False,plate,plate_prior
+N5K,dish_1565117463,без підказки,248.0,348.13,False,plate,plate_prior
+N5K,dish_1565117463,суп -> миска,248.0,348.13,False,plate,plate_prior
+N5K,dish_1565123816,без підказки,110.0,154.62,False,bowl,plate_prior
+N5K,dish_1565123816,суп -> миска,110.0,154.62,False,bowl,plate_prior
+N5K,dish_1565638599,без підказки,279.0,288.25,False,plate,plate_prior
+N5K,dish_1565638599,суп -> миска,279.0,288.25,False,plate,plate_prior
+N5K,dish_1565898158,без підказки,194.0,411.51,False,plate,plate_prior
+N5K,dish_1565898158,суп -> миска,194.0,411.51,False,plate,plate_prior
+N5K,dish_1565898193,без підказки,268.0,1181.1,False,bowl,plate_prior
+N5K,dish_1565898193,суп -> миска,268.0,1181.1,False,bowl,plate_prior
+N5K,dish_1565898361,без підказки,202.0,247.74,False,plate,plate_prior
+N5K,dish_1565898361,суп -> миска,202.0,247.74,False,plate,plate_prior
+N5K,dish_1565974409,без підказки,228.0,1016.87,False,bowl,plate_prior
+N5K,dish_1565974409,суп -> миска,228.0,1016.87,False,bowl,plate_prior
+N5K,dish_1566589933,без підказки,122.0,204.12,False,plate,plate_prior
+N5K,dish_1566589933,суп -> миска,122.0,204.12,False,plate,plate_prior
+N5K,dish_1566838286,без підказки,145.0,134.69,False,plate,plate_prior
+N5K,dish_1566838286,суп -> миска,145.0,134.69,False,plate,plate_prior
+N5K,dish_1566838351,без підказки,417.0,1435.21,False,bowl,plate_prior
+N5K,dish_1566838351,суп -> миска,417.0,1435.21,False,bowl,plate_prior
+N5K,dish_1566851584,без підказки,222.0,319.63,False,bowl,plate_prior
+N5K,dish_1566851584,суп -> миска,222.0,319.63,False,bowl,plate_prior
+N5K,dish_1567007814,без підказки,152.0,149.22,False,bowl,plate_prior
+N5K,dish_1567007814,суп -> миска,152.0,149.22,False,bowl,plate_prior
+N5K,dish_1567007848,без підказки,243.0,476.16,False,plate,plate_prior
+N5K,dish_1567007848,суп -> миска,243.0,476.16,False,plate,plate_prior
+N5K,dish_1568305225,без підказки,144.0,85.62,False,plate,plate_prior
+N5K,dish_1568305225,суп -> миска,144.0,85.62,False,plate,plate_prior
+N5K,dish_1568401302,без підказки,561.0,4409.78,False,bowl,plate_prior
+N5K,dish_1568401302,суп -> миска,561.0,4409.78,False,bowl,plate_prior
+ECUSTFD,ecust_apple001T(1),без підказки,244.5,137.02,False,plate,plate_prior
+ECUSTFD,ecust_apple001T(1),суп -> миска,244.5,137.02,False,plate,plate_prior
+ECUSTFD,ecust_apple002T(1),без підказки,232.5,201.33,False,plate,plate_prior
+ECUSTFD,ecust_apple002T(1),суп -> миска,232.5,201.33,False,plate,plate_prior
+ECUSTFD,ecust_apple003T(1),без підказки,219.0,183.03,False,plate,plate_prior
+ECUSTFD,ecust_apple003T(1),суп -> миска,219.0,183.03,False,plate,plate_prior
+ECUSTFD,ecust_apple004T(1),без підказки,234.0,195.79,False,plate,plate_prior
+ECUSTFD,ecust_apple004T(1),суп -> миска,234.0,195.79,False,plate,plate_prior
+ECUSTFD,ecust_banana001T(1),без підказки,149.8,135.84,False,plate,plate_prior
+ECUSTFD,ecust_banana001T(1),суп -> миска,149.8,135.84,False,plate,plate_prior
+ECUSTFD,ecust_banana002T(1),без підказки,156.9,95.84,False,plate,plate_prior
+ECUSTFD,ecust_banana002T(1),суп -> миска,156.9,95.84,False,plate,plate_prior
+ECUSTFD,ecust_banana003T(1),без підказки,139.0,143.77,False,plate,plate_prior
+ECUSTFD,ecust_banana003T(1),суп -> миска,139.0,143.77,False,plate,plate_prior
+ECUSTFD,ecust_banana004T(1),без підказки,159.6,125.8,False,plate,plate_prior
+ECUSTFD,ecust_banana004T(1),суп -> миска,159.6,125.8,False,plate,plate_prior
+ECUSTFD,ecust_bread001T(1),без підказки,26.6,30.39,False,plate,plate_prior
+ECUSTFD,ecust_bread001T(1),суп -> миска,26.6,30.39,False,plate,plate_prior
+ECUSTFD,ecust_bread002T(1),без підказки,28.8,30.11,False,plate,plate_prior
+ECUSTFD,ecust_bread002T(1),суп -> миска,28.8,30.11,False,plate,plate_prior
+ECUSTFD,ecust_bread003T(1),без підказки,26.0,29.11,False,plate,plate_prior
+ECUSTFD,ecust_bread003T(1),суп -> миска,26.0,29.11,False,plate,plate_prior
+ECUSTFD,ecust_bread004T(1),без підказки,27.7,37.98,False,plate,plate_prior
+ECUSTFD,ecust_bread004T(1),суп -> миска,27.7,37.98,False,plate,plate_prior
+ECUSTFD,ecust_bun001T(1),без підказки,80.4,147.27,False,plate,plate_prior
+ECUSTFD,ecust_bun001T(1),суп -> миска,80.4,147.27,False,plate,plate_prior
+ECUSTFD,ecust_bun002T(1),без підказки,93.6,200.36,False,plate,plate_prior
+ECUSTFD,ecust_bun002T(1),суп -> миска,93.6,200.36,False,plate,plate_prior
+ECUSTFD,ecust_bun003T(1),без підказки,93.2,266.52,False,plate,plate_prior
+ECUSTFD,ecust_bun003T(1),суп -> миска,93.2,266.52,False,plate,plate_prior
+ECUSTFD,ecust_bun004T(1),без підказки,83.9,204.81,False,plate,plate_prior
+ECUSTFD,ecust_bun004T(1),суп -> миска,83.9,204.81,False,plate,plate_prior
+ECUSTFD,ecust_doughnut001T(1),без підказки,49.0,55.24,False,plate,plate_prior
+ECUSTFD,ecust_doughnut001T(1),суп -> миска,49.0,55.24,False,plate,plate_prior
+ECUSTFD,ecust_doughnut002T(1),без підказки,65.6,38.55,False,plate,plate_prior
+ECUSTFD,ecust_doughnut002T(1),суп -> миска,65.6,38.55,False,plate,plate_prior
+ECUSTFD,ecust_doughnut003T(1),без підказки,67.1,43.02,False,plate,plate_prior
+ECUSTFD,ecust_doughnut003T(1),суп -> миска,67.1,43.02,False,plate,plate_prior
+ECUSTFD,ecust_doughnut004T(1),без підказки,62.5,62.24,False,plate,plate_prior
+ECUSTFD,ecust_doughnut004T(1),суп -> миска,62.5,62.24,False,plate,plate_prior
+ECUSTFD,ecust_egg001T(1),без підказки,57.0,55.58,False,plate,plate_prior
+ECUSTFD,ecust_egg001T(1),суп -> миска,57.0,55.58,False,plate,plate_prior
+ECUSTFD,ecust_egg002T(1),без підказки,62.0,92.98,False,plate,plate_prior
+ECUSTFD,ecust_egg002T(1),суп -> миска,62.0,92.98,False,plate,plate_prior
+ECUSTFD,ecust_egg003T(1),без підказки,54.5,70.95,False,plate,plate_prior
+ECUSTFD,ecust_egg003T(1),суп -> миска,54.5,70.95,False,plate,plate_prior
+ECUSTFD,ecust_egg004T(1),без підказки,59.2,95.13,False,plate,plate_prior
+ECUSTFD,ecust_egg004T(1),суп -> миска,59.2,95.13,False,plate,plate_prior
+ECUSTFD,ecust_fired_dough_twist001T(1),без підказки,37.8,24.72,False,plate,plate_prior
+ECUSTFD,ecust_fired_dough_twist001T(1),суп -> миска,37.8,24.72,False,plate,plate_prior
+ECUSTFD,ecust_fired_dough_twist002T(1),без підказки,45.9,78.98,False,plate,plate_prior
+ECUSTFD,ecust_fired_dough_twist002T(1),суп -> миска,45.9,78.98,False,plate,plate_prior
+ECUSTFD,ecust_fired_dough_twist003T(1),без підказки,41.7,53.37,False,plate,plate_prior
+ECUSTFD,ecust_fired_dough_twist003T(1),суп -> миска,41.7,53.37,False,plate,plate_prior
+ECUSTFD,ecust_fired_dough_twist004T(1),без підказки,39.6,38.15,False,plate,plate_prior
+ECUSTFD,ecust_fired_dough_twist004T(1),суп -> миска,39.6,38.15,False,plate,plate_prior
+ECUSTFD,ecust_grape001T(1),без підказки,448.0,395.58,False,plate,plate_prior
+ECUSTFD,ecust_grape001T(1),суп -> миска,448.0,395.58,False,plate,plate_prior
+ECUSTFD,ecust_grape002T(1),без підказки,219.5,197.16,False,plate,plate_prior
+ECUSTFD,ecust_grape002T(1),суп -> миска,219.5,197.16,False,plate,plate_prior
+ECUSTFD,ecust_lemon001T(1),без підказки,94.2,78.28,False,plate,plate_prior
+ECUSTFD,ecust_lemon001T(1),суп -> миска,94.2,78.28,False,plate,plate_prior
+ECUSTFD,ecust_lemon002T(1),без підказки,97.5,70.19,False,plate,plate_prior
+ECUSTFD,ecust_lemon002T(1),суп -> миска,97.5,70.19,False,plate,plate_prior
+ECUSTFD,ecust_lemon003T(1),без підказки,92.3,77.44,False,plate,plate_prior
+ECUSTFD,ecust_lemon003T(1),суп -> миска,92.3,77.44,False,plate,plate_prior
+ECUSTFD,ecust_lemon004T(1),без підказки,90.1,60.86,False,plate,plate_prior
+ECUSTFD,ecust_lemon004T(1),суп -> миска,90.1,60.86,False,plate,plate_prior
+ECUSTFD,ecust_litchi001T(1),без підказки,38.4,105.19,False,,distance_prior
+ECUSTFD,ecust_litchi001T(1),суп -> миска,38.4,105.19,False,,distance_prior
+ECUSTFD,ecust_litchi002T(1),без підказки,39.8,38.43,False,,distance_prior
+ECUSTFD,ecust_litchi002T(1),суп -> миска,39.8,38.43,False,,distance_prior
+ECUSTFD,ecust_litchi003T(1),без підказки,51.5,73.24,False,,distance_prior
+ECUSTFD,ecust_litchi003T(1),суп -> миска,51.5,73.24,False,,distance_prior
+ECUSTFD,ecust_litchi004T(1),без підказки,40.9,160.12,False,,distance_prior
+ECUSTFD,ecust_litchi004T(1),суп -> миска,40.9,160.12,False,,distance_prior
+ECUSTFD,ecust_mango001T(1),без підказки,192.3,137.78,False,plate,plate_prior
+ECUSTFD,ecust_mango001T(1),суп -> миска,192.3,137.78,False,plate,plate_prior
+ECUSTFD,ecust_mango002T(1),без підказки,150.5,94.76,False,plate,plate_prior
+ECUSTFD,ecust_mango002T(1),суп -> миска,150.5,94.76,False,plate,plate_prior
+ECUSTFD,ecust_mango003T(1),без підказки,203.0,218.9,False,plate,plate_prior
+ECUSTFD,ecust_mango003T(1),суп -> миска,203.0,218.9,False,plate,plate_prior
+ECUSTFD,ecust_mango004T(1),без підказки,55.1,56.23,False,plate,plate_prior
+ECUSTFD,ecust_mango004T(1),суп -> миска,55.1,56.23,False,plate,plate_prior
+ECUSTFD,ecust_mooncake001T(1),без підказки,39.9,17.07,False,plate,plate_prior
+ECUSTFD,ecust_mooncake001T(1),суп -> миска,39.9,17.07,False,plate,plate_prior
+ECUSTFD,ecust_mooncake002T(1),без підказки,43.8,20.68,False,plate,plate_prior
+ECUSTFD,ecust_mooncake002T(1),суп -> миска,43.8,20.68,False,plate,plate_prior
+ECUSTFD,ecust_mooncake003T(1),без підказки,45.1,21.57,False,plate,plate_prior
+ECUSTFD,ecust_mooncake003T(1),суп -> миска,45.1,21.57,False,plate,plate_prior
+ECUSTFD,ecust_mooncake004T(1),без підказки,41.8,19.21,False,plate,plate_prior
+ECUSTFD,ecust_mooncake004T(1),суп -> миска,41.8,19.21,False,plate,plate_prior
+ECUSTFD,ecust_orange001T(1),без підказки,220.5,221.27,False,plate,plate_prior
+ECUSTFD,ecust_orange001T(1),суп -> миска,220.5,221.27,False,plate,plate_prior
+ECUSTFD,ecust_orange002T(1),без підказки,197.9,229.25,False,plate,plate_prior
+ECUSTFD,ecust_orange002T(1),суп -> миска,197.9,229.25,False,plate,plate_prior
+ECUSTFD,ecust_orange003T(1),без підказки,202.5,299.33,False,bowl,plate_prior
+ECUSTFD,ecust_orange003T(1),суп -> миска,202.5,299.33,False,bowl,plate_prior
+ECUSTFD,ecust_orange004T(1),без підказки,218.0,198.3,False,plate,plate_prior
+ECUSTFD,ecust_orange004T(1),суп -> миска,218.0,198.3,False,plate,plate_prior
+ECUSTFD,ecust_peach001T(1),без підказки,103.8,67.87,False,plate,plate_prior
+ECUSTFD,ecust_peach001T(1),суп -> миска,103.8,67.87,False,plate,plate_prior
+ECUSTFD,ecust_peach002T(1),без підказки,105.8,70.95,False,plate,plate_prior
+ECUSTFD,ecust_peach002T(1),суп -> миска,105.8,70.95,False,plate,plate_prior
+ECUSTFD,ecust_peach003T(1),без підказки,108.1,74.63,False,plate,plate_prior
+ECUSTFD,ecust_peach003T(1),суп -> миска,108.1,74.63,False,plate,plate_prior
+ECUSTFD,ecust_peach004T(1),без підказки,96.2,59.64,False,plate,plate_prior
+ECUSTFD,ecust_peach004T(1),суп -> миска,96.2,59.64,False,plate,plate_prior
+ECUSTFD,ecust_pear001T(1),без підказки,249.0,177.17,False,plate,plate_prior
+ECUSTFD,ecust_pear001T(1),суп -> миска,249.0,177.17,False,plate,plate_prior
+ECUSTFD,ecust_pear002T(1),без підказки,205.5,162.25,False,plate,plate_prior
+ECUSTFD,ecust_pear002T(1),суп -> миска,205.5,162.25,False,plate,plate_prior
+ECUSTFD,ecust_pear003T(1),без підказки,280.0,226.13,False,plate,plate_prior
+ECUSTFD,ecust_pear003T(1),суп -> миска,280.0,226.13,False,plate,plate_prior
+ECUSTFD,ecust_pear004T(1),без підказки,247.0,133.88,False,plate,plate_prior
+ECUSTFD,ecust_pear004T(1),суп -> миска,247.0,133.88,False,plate,plate_prior
+ECUSTFD,ecust_plum001T(1),без підказки,151.8,119.31,False,plate,plate_prior
+ECUSTFD,ecust_plum001T(1),суп -> миска,151.8,119.31,False,plate,plate_prior
+ECUSTFD,ecust_plum002T(1),без підказки,90.7,52.49,False,plate,plate_prior
+ECUSTFD,ecust_plum002T(1),суп -> миска,90.7,52.49,False,plate,plate_prior
+ECUSTFD,ecust_plum003T(1),без підказки,103.3,57.5,False,plate,plate_prior
+ECUSTFD,ecust_plum003T(1),суп -> миска,103.3,57.5,False,plate,plate_prior
+ECUSTFD,ecust_plum004T(1),без підказки,106.9,45.47,False,plate,plate_prior
+ECUSTFD,ecust_plum004T(1),суп -> миска,106.9,45.47,False,plate,plate_prior
+ECUSTFD,ecust_qiwi001T(1),без підказки,154.4,111.63,False,plate,plate_prior
+ECUSTFD,ecust_qiwi001T(1),суп -> миска,154.4,111.63,False,plate,plate_prior
+ECUSTFD,ecust_qiwi002T(1),без підказки,154.9,124.81,False,plate,plate_prior
+ECUSTFD,ecust_qiwi002T(1),суп -> миска,154.9,124.81,False,plate,plate_prior
+ECUSTFD,ecust_qiwi003T(1),без підказки,144.6,107.16,False,plate,plate_prior
+ECUSTFD,ecust_qiwi003T(1),суп -> миска,144.6,107.16,False,plate,plate_prior
+ECUSTFD,ecust_qiwi004T(1),без підказки,185.8,207.27,False,plate,plate_prior
+ECUSTFD,ecust_qiwi004T(1),суп -> миска,185.8,207.27,False,plate,plate_prior
+ECUSTFD,ecust_sachima001T(1),без підказки,37.6,113.89,False,plate,plate_prior
+ECUSTFD,ecust_sachima001T(1),суп -> миска,37.6,113.89,False,plate,plate_prior
+ECUSTFD,ecust_sachima002T(1),без підказки,32.9,109.44,False,plate,plate_prior
+ECUSTFD,ecust_sachima002T(1),суп -> миска,32.9,109.44,False,plate,plate_prior
+ECUSTFD,ecust_sachima003T(1),без підказки,29.0,118.88,False,plate,plate_prior
+ECUSTFD,ecust_sachima003T(1),суп -> миска,29.0,118.88,False,plate,plate_prior
+ECUSTFD,ecust_sachima004T(1),без підказки,33.4,49.1,False,plate,plate_prior
+ECUSTFD,ecust_sachima004T(1),суп -> миска,33.4,49.1,False,plate,plate_prior
+ECUSTFD,ecust_tomato001T(1),без підказки,214.5,107.56,False,plate,plate_prior
+ECUSTFD,ecust_tomato001T(1),суп -> миска,214.5,107.56,False,plate,plate_prior
+ECUSTFD,ecust_tomato002T(1),без підказки,154.2,95.64,False,plate,plate_prior
+ECUSTFD,ecust_tomato002T(1),суп -> миска,154.2,95.64,False,plate,plate_prior
+ECUSTFD,ecust_tomato003T(1),без підказки,186.4,95.69,False,plate,plate_prior
+ECUSTFD,ecust_tomato003T(1),суп -> миска,186.4,95.69,False,plate,plate_prior
+ECUSTFD,ecust_tomato004T(1),без підказки,173.4,127.61,False,plate,plate_prior
+ECUSTFD,ecust_tomato004T(1),суп -> миска,173.4,127.61,False,plate,plate_prior
